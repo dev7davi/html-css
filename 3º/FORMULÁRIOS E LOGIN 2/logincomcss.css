@@ -1,0 +1,116 @@
+:root {
+    font-size: 62.5%;
+}
+
+html {
+    background-color: #95a5a6;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%; 
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%; /* ou min-height: 100vh; -- com isso eu posso remover do meu html, pois lida com a viewport*/
+    margin: 0; /*Se eu colocar o min-height: 100vh; -- Não preciso 'consertar' com essa margin.*/
+}
+/*1 - Após alinhar com o flexbox, preciso alinhar a pagina toda, pensando na solução , chegamos a conclusão que será necessário definir um height la no html e body*/
+/*1 - Em seguida quando fizermos isso , pode ser que háa possibilidade do browser apresentar uma margin padrão e o scroll ficar a vista. Para eliminar o scroll, vamos colocar uma margin: 0; */
+
+form {
+    width: 250px;
+    height: 215px;
+    margin: 0 auto;
+    background-color: #ecf0f1;
+    box-shadow: 0px 1px 10px #333;
+
+}
+
+
+fieldset {
+    border: none;
+    margin-top: 10px;
+}
+
+
+input,
+label {
+    display: block;
+    width: 100%;
+    /*Se eu parar por aqui , vou ver que no meu botão de entrar está com o width correto, menos os dois de cima e eu quero que o padding some da largura total do elemento*/
+    box-sizing: border-box; /*Para a solução desta questão add box-sizing para alinhar*/
+    
+}
+
+label {
+    margin-bottom: .25em;
+}
+
+input {
+    padding: .75em;
+    border-radius: 2.5px;
+    margin-bottom: 1.5em;
+    border: 1px solid #bbb;
+    font-size: 1em;
+    
+
+}
+input:hover {
+    box-shadow: 0px 0px 10px #bbb;
+    transition-property: box-shadow;
+    transition-duration: .5s;
+}
+.input_label {
+    margin-top: 10px;
+}
+legend {
+    padding: 1em;
+    text-align: center;
+    font-weight: bold;
+    color: #454e4f;
+    font-size: 1.2em;
+    
+}
+/* Vamos agora criar uma classe para o meu botão de entrar -- vamos colocar o cursor e adequar o width ao conteudo do botão e colocá-lo para a direita*/
+.btn2 {
+    
+    cursor:pointer;
+    width: fit-content;
+    /*margin-left: auto; /*É como se eu colocasse todo o tamanho que está do lado direito para o lado esquerdo*/
+    background-color: rgb(59, 59, 155);
+    color: white;
+    padding: 5px 10px;
+}
+.btn2:hover {
+    background-color:rgb(26, 26, 228);
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+/* ----- Colocar o botão de reset, para apagar o formulário ----- */
+.btn1 {
+    
+    cursor:pointer;
+    width: fit-content;
+    /*margin-right: auto; /*É como se eu colocasse todo o tamanho que está do lado direito para o lado esquerdo*/
+    background-color: rgb(199, 21, 21);
+    color: white;
+    padding: 5px 10px;
+}
+.btn1:hover {
+    background-color:rgb(235, 11, 11);
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+.btns {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+   
+    
+}
+.padding {
+    padding: 5px 40px;
+}

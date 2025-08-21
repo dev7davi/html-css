@@ -1,0 +1,158 @@
+body {
+    background-color: #0c1014;
+    color: white;
+    /* Width e max-width para definir a largura do corpo aonde vai todo o meu conteúdo (o limite dele)*/
+    width: 90%;
+    max-width: 960px;
+    /* Para que eu posso centralizar o meu corpo - defino margem*/
+    margin: 0 auto;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.main-title{
+    font-size: 62px;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 46px 0 ;
+    
+
+}
+/*Definiu o titulo principal , agora vai para o header*/
+.header {
+    /*Conforme estão em uma mesma linha - já me da de cara a opção de trabalhar com display:flex.
+    E vejo que estão colados nas paredes do body com uma "margenzinha"- Me faz lembrar o space-between, aonde ele joga a nav de um lado e o h1 de outro*/
+    display: flex;
+    background-color: #6296b8;
+    padding: 16px; /*Distanciar do topo do browser*/
+    justify-content: space-between;
+    align-items: center;
+    
+}
+/*Ele já foi para a logo*/
+.header__logo {
+    font-size: 36px;
+    text-transform: uppercase;
+    margin-left: 16px;
+    letter-spacing: 2px;
+}
+/*Vou colocar uma class dentro da minha ul, pois pode dar problema não neste projeto , mas em outro (pegue o costume e o equilibrio de colocar classes). Poderia utilizar o header__nav , e no meu CSS colocar [.header__nav ul] , mas como disse , é um risco ----- texto copiado do html -----*/
+.header__nav ul {
+    display: flex;
+    list-style-type: none;
+    font-size: 18px;
+    gap: 16px;
+}
+.header__nav a {
+    color: white;
+    text-decoration: none;
+    padding: 16px; /*Vou colocar esse padding aqui , sendo que eu poderia colocar o gap na [.header__nav ul] , mas não vou colocar , porque depois vou mudar o botão "PLANO" e isso poderia interferir*/
+    border-radius: 6px;
+    
+}
+/*O CSS tem um problema com especificidade, pois quanto mais específico (mais caracteres/independente) o meu seletor tiver, mais eu tenho que colocar uma representatividade aqui - como a baixo [ .header__nav li. header__nav--active ]
+
+
+.header__nav li .header__nav--active {
+    background-color: yellow;
+    color: black;
+}*/
+
+/* Poderia até colocar a classe pra todas as minhas a's , mas irira ficar muito "sujo" */
+
+/* Posso utilizar desta maneira mais simples e limpa -> */
+
+a.header__nav--active{
+    background-color: yellow;
+    color: black;
+    pointer-events: none; /*É uma função aonde eu digo para o meu browser que mesmo sendo um link clicável - ele não permite que vire a "mãezinha" de clicavel no link e nem o underline que eu coloquei do text-decoration*/
+    
+
+    /*  cursor: default;  ---- tem vários tipos de cursores além do default" */
+    /* Permite que click e aparece o underline, mas não aparece a "mãezinha" */
+
+}
+.header__nav a:hover {
+    text-decoration:underline;
+}
+/* vou agora trazer um display:flex para a minha section" para que ele possa trazer a mesma ideia da <nav> */
+
+.pricing {
+    display: flex;
+    gap: 16px;
+        
+}
+.pricing-plan{
+    /*Para que as minhas divs venham se centralizar e se dividir corretamente nessa área central, eu coloco flex:  [algum número] , pois esse flex é a abreviação(atalho) para flex-grow / flex-basis / flex-shrink */
+    /*Se eu colocar flex-grow:1 ; vai dar na mesma*/
+    flex: 1;
+    background-color: #1f2c2c;
+    padding: 30px;
+    border-radius: 6px;
+    /*Posso colocar uma "expansão" no meu box-shadow, sendo que ao invés de 4 propriedades (0 5px 12px black) eu adiciono antes da cor um [px] (se for n° negativo reduz, se for n° positivo expande*/
+    box-shadow: 0 5px 12px black;
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+.pricing-plan__title {
+    text-transform: uppercase;
+    border-bottom: 2px solid #cbe300;
+    margin-top: 0;
+    padding-bottom: 10px;
+    letter-spacing: 2px;
+}
+.pricing-plan p {
+    margin-top: 0;
+
+}
+.pricing-plan__price {
+    font-size: 33px;
+}
+.pricing-plan__features {
+    margin: 0 0 35px;
+    color:#b5b5b5;
+    padding-left: 16px;
+    line-height: 1.8; /* altura da linha (não coloca "px")*/
+    flex: 1;
+
+}
+.pricing-plan__cta {
+    text-decoration: none;
+    color:white;
+    border: 2px solid #cbe300;
+    border-radius: 10px;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: bold; /*deixar em negrito*/
+    /*bora lá no pricing-plan , pois precisa lá de um display:flex , porque dentro dele eu vou distribuir os meus elementos também*/
+    padding: 16px 10px;
+    text-align: center;
+
+    /* Como eu faço para alinhar o meu "assine já"?
+
+    1° Precisamos entender que cada div é um "flex-container" e eu quero mexer no meu flex-item.
+
+    2° Preciso colocar em pauta que ambos devem ter a mesma altura [a lista deve ter a mesma altura, o assine já deve ter a mesma altura](enfim, todos alinhados).
+    Então utilizo o flex-grow: para que, da forma como está ((flex-direction:colunm)) eu venha distribuir os mesmos espaços , fazendo com que tenham a mesma altura.*/
+
+    /*3° Escolho no caso a minha lista e coloco o flex:1 lá*/
+
+}
+ /*para que possa colocar um pseudo-elemento -- [ :: (alguma coisa) ]*/
+.pricing-plan__features li::marker {
+    color: #cbe300;
+}
+
+.pricing-plan__cta:hover {
+    background-color:#cbe300;
+    border-radius: 6px;
+    color: #05080a;
+}
+
+
+
+
+
+
+
+

@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+@font-face {
+    font-family: 'Inter', sans-serif;
+    src: url(../Fonts/Inter-SemiBold.ttf);
+}
+:root{
+    --primary-color: #FED001;
+}
+html{
+    
+    /*font-size: 62.5%;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400px;*/
+    font: 400 62.5% 'Inter', sans-serif;
+}
+/* Vamos voltar o padrão para 16px as letras -- lembra-se que em todos os links , devido a isso o "em" vai valer 16px */
+p, a {
+    font-size: 1.6rem;
+    
+}
+h1 {
+    font-size: 4.8rem;
+}
+h2 {
+    font-size: 4rem;
+}
+h3 {
+    font-size: 3.2rem;
+}
+/*Se eu quiser colocar uma determinada cor somente para o elemento "a" da minha "nav" , eu coloco dessa maneira abaixo e colocar " nav a { color: red } " ou colocar também uma coisa que chama HERANÇA - aonde a cor que essa minha tag "a " da nave vai herdar - INHERIT*/
+nav a {
+    color: inherit;
+}
+.upper{
+    text-transform: uppercase;
+}
+.btn {
+    outline: 1px solid black;
+    background-color: transparent;
+    border-radius: 4px;
+    font-size: 1.8rem;
+    text-decoration: none;
+    padding: 1.6rem 4.5rem;
+    display: inline-block;
+    color: black;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.btn:hover {
+    
+    color:  var(--primary-color);
+    background-color: black;
+    outline: 1px solid var(--primary-color);
+    transition-property: background-color, outline;
+    transition-duration: .5s, .5s;
+
+}
+.wrapperContainer{
+    padding-top: 1px;
+}
+
+.wrapperContainer-dark { /* Eu sou o dono da herança */
+    background-color: #6d6a6a;
+    color: #fafafa; /*Essa é a cor que segue - se eu colocar outra abaixo , vai seguir ela*/
+    padding: 20px;
+    text-align: center;
+}
+.wrapperContainer-dark1 { 
+    background-color: black;
+    color: #fafafa; 
+    padding: 0px;
+    text-align: center;
+    
+}
+.fixed {
+    position: sticky;
+    width: 100%;
+    top: 0;
+    left: 0;
+
+/* Veja os "id's" onde estão agora e coloquem na section onde eles estavam que você verá a diferença*/
+
+}
+.wrapperContainer-padded {
+    padding-top: 12rem;
+}
+
+
+
+.wrapperContainer-light {
+    background-color: #fafafa;
+    
+}
+.wrapperContainer-dark2 {
+    background-color: #003460;
+    color: #fafafa;
+}
+.container{
+    max-width: 127.6rem /*Que é a mesma coisa que 1276 px como está no figma*/;
+    margin: auto; /*Para centralizar*/
+}
+.section_title {
+    padding: 7rem 0;
+    text-align: center;
+    margin: 0;
+}
+.section_btn{
+    
+    margin: 100px;
+}
+
+  /*/----------------------- HEADER -----------------------------/*/
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--primary-color);
+    padding: 2rem 0;
+
+}
+.header_nav a {
+    padding: .75em 1.15em;
+    border: solid 1px; /*Não precisei colocar a cor, pois ele herda a cor da font que foi colocada no header */
+    text-decoration: none;
+    border-radius: 5px;
+    
+}
+.header_nav ul{
+    display: flex;
+    gap: 2rem;
+    list-style-type: none;
+}
+
+.header_nav a:hover {
+    background-color:var(--primary-color);
+    color: black;
+    transition-property: background-color, color;
+    transition-duration: .5s, .5s;
+}
+/* Para eu trabalhar com a parte do banner , que seria a principal , eu posso estar colocando o Pai como display:flex */
+
+.wrapperContainer-hero {
+    /*background-image:linear-gradient(rgb(252, 252, 252),rgb(255, 251, 28), var(--primary-color));*/
+    background-image:linear-gradient(transparent, rgb(252, 234, 72));
+    
+}
+/* Se for manter assim , o meu filho , só tenho 3 flex-items. porém vou precisar colocar uma div no meu h1 e a . */
+/* Faça o teste salvando com e sem div para vocÊ ver */
+
+.heroBanner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /*background-color: var(--primary-color);*/
+    gap: 20rem; /* O gap melhorou na parte de deixar o espaçamento do texto principal h1 igual - deixnado um espaço adequado para com a imagem ao lado*/
+    
+
+}
+.hero_title {
+    margin-bottom:4rem; /* Observe que vou ter que transformar o meu .btn em display:inline-block - devido a tag 'a' ser em linha e por esse motivo não da pra fazer isso*/
+}
+/* -----------------------ARTICLES --------------------*/
+
+/* Iremos padronizar lá em cima o h3 e h2 */
+.cursos {
+    text-align: center;
+}
+.cursosContainer {
+    display: flex; /*Só de colocar como display:flex ja organizou certin*/
+    text-align: left; /*Colocou o teste onde queria*/
+    gap: 30px;
+    
+}
+/*.curso_card {
+    /*border: 1px solid #bebaba;
+    /*Para resolver o problema de que cada curso estava com um tamanho diferente do outro, eu coloco o flex:1 que é a abreviação do - grow - shrink - basis */
+    /*border-radius: 10px;
+    overflow: hidden;/ /*Esconde a minha imagem dentro da borda/
+    flex:1;
+}
+
+.curso_card img {
+    display: block;
+    width: 100%;
+    
+}
+.curso_card h3 {
+    font-size: 2.4rem; /Font estava menor por isso colocou/
+
+}
+.curso_card p {
+    font-size: 1.8rem; /Font estava menor por isso colocou/
+    line-height: 1.5; /Espaçamento entre linhas/
+}
+.cursos_card_content {
+    padding: 1rem 1.25rem;
+    border: 1px solid #e7e4e4;
+    border-radius: 0 0 8px 8px;
+    border-top: transparent;
+    
+
+}
+/Para padronizar o titulo de duas sections , vamos colocar uma classe no h2 , lá do "Principais cursos"/
+/Vamos colocar essa classe la perto dos estilos genéricos , lá em cima/
+
+/--------------------- ESCOLA ---------------/
+
+.escola {
+    display: flex;
+    gap: 5rem;
+    
+    padding: 6rem 0  0;
+}
+
+.escola_title {
+    font-size: 3.2rem ;
+    margin-top: 90px;
+}
+.escola p{
+    line-height: 1.5em;
+}
+/* -----------CONTATOS E FOOTER --------------*/
+
+.contatos_address{
+    text-align: right;
+    font: 400 1.5rem 'Inter', sans-serif;
+    padding: 20px 0 60px 0;
+    line-height: 25px;
+}
+footer a{
+    text-decoration: none;
+    color: black;
+}
+footer a:hover{
+    color: #FED001;
+    transition-property: color;
+    transition-duration: .2s;
+}

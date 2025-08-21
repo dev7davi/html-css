@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Variaveis</title>
+
+    <style>
+
+        html {
+            font-size: 200%;
+        }
+        :root {
+            --color: red;
+
+        }
+        .container {
+            color: var(--color); 
+        }
+        p {
+            color: var(--color)
+        }
+        .div1 {
+            --color: green;
+        }
+        /*Observe que o filho segue sempre o Pai. Quando eu coloco a variavel para o container, ambas as divs se transformam na cor do container , porem se eu tenho uma classe a mais depois do container e coloco uma variavel e esse variavel eu adiciono ao paragrafo , o filho via seguir o pai*/
+
+    </style>
+
+</head>
+<body>
+    
+    <div class="container">
+        <div class="div1">
+            <p>Lorem, ipsum dolor</p>
+        </div>
+    
+        <div class="div2">
+            <p>Lorem, ipsum dolor</p>
+        </div>
+    </div>
+</body>
+</html>

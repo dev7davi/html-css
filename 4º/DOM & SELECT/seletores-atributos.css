@@ -1,0 +1,24 @@
+/*a[href="#"] {
+    color: rgb(48, 197, 85);
+}*/
+
+/* Caso eu queira mostrar para o desenvolvedor que é um link falso, para que ele possa futuramento excluir para que não apareça para o meu usuário, coloco um opacity=.2*/
+
+/*a[href="#"] {
+    opacity: .2;
+}*/
+a[href="#"]:not(.link-ok) {
+    color: rgb(24, 241, 223);
+}
+
+a[href^="http"] {
+    color: red;
+}
+
+a[href$="pdf"] {
+    background-image: linear-gradient(rgb(199, 114, 114),rgb(121, 121, 194),rgb(147, 184, 147),white);
+}
+
+a[target="_blank"] {
+    text-transform: uppercase;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Details</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: space-between;
+            flex-direction: column;
+            align-items: center;
+        }
+        /*Se quiser mudar somente a cor da setinha ou o modelo, não temos um codigo para isso, seria mais na gambiarra , pois ficamos dependentes do browser (ele que decide)*/
+        details {
+            color:blue;
+            
+        }
+        summary {
+            color:rgb(4, 110, 110);
+            background-color: rgb(206, 114, 114);
+            margin-bottom: 1em;
+            padding: .5em;
+            width: 500px;
+
+            /*cursor: pointer;*/
+            
+            /*Colocando o cursor somente no summary, somente o summary(titulo) , vai aparecer , na descrição não.
+            Posso colocar nos dois como abiaxo.*/
+        }
+        details, summary {
+            cursor:pointer;
+        }
+        
+        details[open]:hover {
+            color: white;
+            background-color: black;
+            transition-property: color, background-color;
+            transition-duration: 5s, 5s;
+
+        }
+    </style>
+
+<head>
+<body>
+
+    <h1>Curso Frontend</h1>
+    <details open> <!-- Posso colocar ele ja aberto por padrão, usando esse "open"-->
+        <summary>Pré-requisitos</summary>
+        <p>Nenhum conhecimento prévio</p>
+    </details>
+    
+    <details>
+        <summary>Carga horária</summary>
+        <p>120 horas</p>
+    </details>
+        
+</body>
+</html>

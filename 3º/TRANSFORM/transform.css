@@ -1,0 +1,52 @@
+body {
+   
+    margin-bottom: 100vh;
+}
+
+div {
+    outline: 1px solid #888;
+    width: 500px;
+    margin: .5em auto;
+}
+
+p{
+    width: 50%;
+}
+
+.destaque {
+    background-color: yellow;
+}
+
+.div1 .destaque{
+    /* transform: translate(50px, 50px); */
+    transform: translate(50%);
+   
+}
+
+.div2 .destaque{
+    position: relative;
+    left: 50%;
+}
+
+.div3 .destaque{
+    transform: rotate(45deg);
+    
+}
+
+.div4 .destaque{
+    transform: scale(2,1);
+    
+}
+
+.div5 .destaque{
+    transform: skew(1deg, 5deg);
+    
+}
+.div6 .destaque{
+    transform: translate(300px) rotate(30deg);
+    transform-origin: left top;
+}
+.div7 .destaque{
+    transform: rotate(30deg) translate(300px);
+    transform-origin: 100% 0%;
+}

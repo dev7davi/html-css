@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Animações com Scroll</title>
+    <style>
+        /* Estilo básico da página */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 2000px; /* Adiciona altura para o scroll */
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(100px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+
+        .scrolled {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Para fins visuais */
+        section {
+            height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f4f4f4;
+            margin: 50px 0;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="animate-on-scroll">
+        <h2>Seção 1</h2>
+    </section>
+
+    <section class="animate-on-scroll">
+        <h2>Seção 2</h2>
+    </section>
+
+    <section class="animate-on-scroll">
+        <h2>Seção 3</h2>
+    </section>
+
+    <script>
+        // Função para detectar a rolagem e aplicar a classe "scrolled"
+        function handleScroll() {
+            const elements = document.querySelectorAll('.animate-on-scroll');
+            elements.forEach((element) => {
+                const rect = element.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+
+                if (rect.top < windowHeight - 100) {  // 100px de margem antes de ativar
+                    element.classList.add('scrolled');
+                } else {
+                    element.classList.remove('scrolled'); // Opcional: remover classe ao rolar para fora
+                }
+            });
+        }
+
+        // Escuta o evento de rolagem
+        window.addEventListener('scroll', handleScroll);
+
+        // Executa a função ao carregar a página para verificar elementos que já estão visíveis
+        window.addEventListener('load', handleScroll);
+    </script>
+
+</body>
+</html>

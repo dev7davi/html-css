@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Transition</title>
+
+<style>
+
+    div {
+        background-color: orange;
+        width: 200px;
+        height: 150px;
+        margin: 100px auto;
+        /*Vou utilizar as transições aqui mesmo no meu Pai , pois ele vai direcionar e trabalhar no Filho.*/
+
+        /* O que podemos observar também é que 1° você direciona para quem vai a transição la do :hover no transition-property e a duração com o transition-duration --- Falando em property , pode colocar --- transition-property: all; --- considera como todos os que eu colocar no filho*/
+
+        /* Podemos ao invés de segundo , posso colocar milisegundos - ex:  500ms*/
+
+        /* 1-Se eu quero só no width e no height , eu posso fazer o mesmo pensamento individual na diração*/
+        transition-property: width, height, background-color;
+        /* 2-Olha a virgula ai*/
+        transition-duration: 0s, 5s, 2s;
+        /* Temos também outro que nos mostra o tempo de volta da transição*/
+         /*   -->   transition-timing-function: linear;*/
+         /*   -->   transition-timing-function: ease-in;*/
+         /*   -->   transition-timing-function: ease-out;*/
+         /*   -->   transition-timing-function: ease-in-out;*/
+        transition-timing-function: cubic-bezier(.31,1.44,.92,.06);
+        /* 3- Delay também dá*/
+        transition-delay: 1s; /*Apenas da um delay na ida e na volta*/
+
+
+
+        /* Outra opção é o  -----  transition-timing-function: cubic-bezier(); ----- Acesse o site ----- https://cubic-bezier.com/#.17,.67,.83,.67 ----- */
+
+
+
+        /*------ ATALHO ------*/
+        /* ------ transition: property (all) duration(0s) function(ease) delay(0s) ------ */
+        transition: width .5s ease 0s /*não precisa colocar o 0s, pois já é padrão*/ , height 1s ease .3s , backgroun-solor .5s ease;
+    }
+    div:hover {
+        width: 500px;
+        height: 500px;
+        background-color: blue;
+        
+    }
+    /* ------------------------------------------------REGRAS GERAIS--------------------------------------------------------*/
+
+    /* TRANSIÇÃO É SÓ PARA VALOR NUMERICO E NÃO "FONT-FAMILY" QUE SERIA LETRAS --- DIPLAY:NONE PARA DISPLAY:FLEX TAMBÉM NÃO */
+    /* EXISTEM ALGUMAS PROPIEDADES QUE USAM DE FORMA NUMÉRICA E NÃO PRECISA COLOCAR O "0", PORÉM PARA TRANSIÇÃO PRECISA */
+
+
+</style>
+
+</head>
+<body>
+    <div>Davi</div>
+    
+</body>
+</html>

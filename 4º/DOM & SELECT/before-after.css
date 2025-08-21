@@ -1,0 +1,46 @@
+p::before {
+    content: "ANTES";
+}
+p::after {
+    content: "DEPOIS";
+}
+/* Esse texto que podemos colocar ele não cnsegue selecionar , se queira copiar e o leitor de busca não lê */
+div {
+    position: relative;
+    border: 10px solid rgb(202, 10, 10);
+    padding: 1em;
+}
+
+
+p{
+    margin: 0;
+}
+
+/*div::before {
+    content: "";
+    background-color: brown;
+    width: 1em;
+    height: 1em;
+    display: block;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}*/
+div::after {
+    content: "";
+    background-color: brown;
+    width: 1em;
+    height: 1em;
+    display: block;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+div::before {
+    content: url(https://via.placeholder.com/64/0000FF/ffffff);
+    float: left;
+    margin-right: 1em;
+}
+
+
+

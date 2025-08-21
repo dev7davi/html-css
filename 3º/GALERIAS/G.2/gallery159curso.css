@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    --branco-color: rgb(243, 241, 241);
+}
+
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #ccc;
+}
+/* Vou colocar um maximo de largura da minha imagem , pois eu quero que ela se adeque 100% a usa área */
+img {
+    max-width: 100%;
+    display: block;
+    /* opacity: 50%; */
+    
+}
+
+.gallery {
+    width: 60rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .5em;
+    background-color: var(--branco-color);
+    padding: 10px;
+    
+    
+}
+.gallery .div_image {
+    flex-basis: calc(25% - .5em); 
+    /* Eu consigo calcular percentual menos um em  - varios tipos de medidas diferentes
+    E nesse caso , eu estou utilizando o calc para anular o gap e deixar com que os 25% atue sozinho, só que se eu tirar o gap, os espaços internos somem - quando eu aplico o calc, o gap se mantém porém com os 25% , as imagens se encaixam.*/
+    flex-grow: 1;
+
+    /* outline: 2px solid red; Colocamos só para ver o espaço e corrigir */
+
+
+}
+.div_image .descript {
+    text-decoration: none;
+}
+.div_image {
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery .descript{
+    background-color: rgba(0,0,0,.5);
+    text-align: center;
+    color: var(--branco-color);
+    text-transform: uppercase;
+    font-size: 10px;
+    padding: 1em;
+    letter-spacing: 2px;
+    position: absolute;
+    bottom: 0px;
+    /* Quando eu coloquei absolute deu um problema - foi la pra baixo e também sobrou um espacinho, aonde a gente enxerga quando colocar o outline red.
+    Porém a imagem por padrão , ela é elemento de linha e como toda frase que vocÊ escreve precisa ter um espaço para cada palavra, é a mesma coisa com a imagem , ela deixa um espacinho.
+    Para tirar esse espaço, a gente transforma em elemento de bloco - display:block */
+    /* Dando sequência , para resolver a questão do absolute, eu precisa que a minha DIV venha estar relativa, pois ai o meu absolute vai se relacionar com o container DIV e não mais com o BROWSER */
+    /* e PARA RESOLVER A QUESTÃO DE DEIXAR O BACKGROUND DO PARÁGRAFO TOTALIZADO NA IMAGEM, EU UTILIZO O WIDTH:100% */
+    width: 100%;
+    transform: translatey(100%);
+
+}
+.div_image:hover .descript { /*Quando eu quero que o parágrafo se mexa , colocando o mouse sobre a imagem , eu apenas coloco o hover na DIV(imagem) e dou um "espaço" (descendencia) e coloco o parágrafo*/
+    transform: translatey(0%);
+    transition: transform .3s ease-in-out;
+}
+ 
+h1 {
+    margin: 0 0 1em 0;
+}
+
+.div_image img:hover{
+    transform: scale(120%);
+    transition: transform .3s ease-in-out;
+    /* opacity: 100%; */
+}
+
+.div_image::before {
+    content: '';
+    position: absolute;
+    background-color: white;
+    /* bottom: 0; */
+    /* top: 0; */
+    /* right: 0; */
+    /* left: 0; */
+    /* Ao invés de colocar bottom-top-left-right, colocamos "inset" */
+    /* inset: 10px 20px 30px 40px; */
+    inset: 0;
+    opacity: .5;
+    pointer-events: none; /*Faz com que o que ta por trás possa ser clicável e todas as funções funcionem , como se não tivesse esse before*/
+    transform: scale(1);
+    transition: all .3s ease-in-out;
+}
+.div_image:hover::before {
+    opacity: 0;
+    transform: scale(.5);
+}

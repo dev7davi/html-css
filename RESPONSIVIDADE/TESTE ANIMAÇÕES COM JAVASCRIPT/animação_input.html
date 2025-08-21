@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efeito de Escrita no Placeholder</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+       
+        .containerinput_button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 7px;
+        }
+        .button_folder {
+            border: none;
+            border-radius: 5px;
+            background-image: linear-gradient(0deg, #042758, #04275889);
+            height: 35px;
+            width: 75px;
+            color: white;
+            font-weight: bold;
+            font-size: 1em;
+        }
+        .pesquisafolder_container {
+            position: relative;
+            width: 302px;
+            background-color: white;
+        }
+        input[type="text"] {
+            width: 15em;
+            padding: 8px 40px 8px 20px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            outline: none;
+
+
+        }
+        .pesquisafolder_container span {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: .5em;
+            transform: translateY(-50%);
+            color: #888;
+            font-size: 18px;
+
+        }
+        
+    </style>
+</head>
+<body>
+
+    <!-- Campo de input com placeholder inicial -->
+     <div class="containerinput_button">
+     <div class="pesquisafolder_container">
+        <span class="fas fa-search"></span>
+        <input type="text" id="inputField" placeholder="">
+    </div>
+    <script>
+        // Texto que queremos que apareça como placeholder
+        const placeholderText = "       Meu Cliente...";
+
+        // Seleciona o campo de input
+        const inputField = document.getElementById('inputField');
+
+        // Variáveis de controle para a animação
+        let index = 0;
+        const typingSpeed = 200; // Velocidade da digitação (em milissegundos)
+
+        // Função que adiciona o efeito de escrita no placeholder
+        function typePlaceholder() {
+            if (index < placeholderText.length) {
+                // Adiciona uma letra ao placeholder a cada intervalo
+                inputField.placeholder += placeholderText.charAt(index);
+                index++;
+                setTimeout(typePlaceholder, typingSpeed); // Chama a função repetidamente até completar o texto
+            }
+        }
+
+        // Inicia a animação quando a página for carregada
+        window.onload = typePlaceholder;
+    </script>
+    <button class="button_folder">Buscar</button>
+</div>
+</body>
+</html>

@@ -1,0 +1,390 @@
+:root {
+    --primary-color: #FF7833;
+    --secondary-color: #31333B;
+    --terciary-color: #E7E7E7;
+    --quartenary-color: #4f515a;
+    --quintenary-color: #bebfc7;
+    --sextenary-color: #191a1f;
+    /* Essas são as cores que iremos usar */
+    font-size: 62.5%;
+    
+}
+
+body {
+    display: flex;
+    margin: 0;
+    color: var(--terciary-color);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    line-height: 1.7; /*Espaçamento de linhas*/
+    background-image: url(./fundo.png);
+    background-repeat: no-repeat;
+    background-size: cover; /*Para que fique do tamanho da tela inteira*/
+    background-attachment: fixed;
+
+}
+h1 {
+    font-size: 4rem;
+    color: var(--quintenary-color);
+    margin: 2.4rem 0 3rem 0 ;
+}
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--primary-color);
+    margin: 0;
+}
+
+a {
+    
+    color: inherit;
+    padding: 0 0 0 .5rem;
+}
+.main-header {
+    flex: 0 /*vai expandir 0*/ 0 /*vai diminuir 0*/ 26rem;  /* flex: (flex-grow) (flex-shrink) (flex-basis); */
+    /*width: 260px; /*Colocamos 260px, devido no modelo estar 260px se inspecionarmos*/
+    background-color: rgba(49, 51, 59, .6);
+    position: fixed;
+    height: 100vh;
+    
+    
+}
+/* Vou falar para o meu "main" que ele deve crescer e completar o espaço que está faltando. Já para o meu "main-header" ao contrário...não quero que você saia da medida do width*/
+.main {
+    flex: 1 0; /*Estou dizendo: quero que vocÊ expanda, porém não diminua e sem nenhum fim (vai até onde dá na viewport*/
+    
+    background-color: rgba(79, 81, 90, .6);
+    padding: 6.5rem 30rem 7.5rem;
+}
+
+/* Vimos que ao inspecionar o tamanho da fonte , eu posso voltar para 1.6rem, pois os tamanhos se adequaram ao normalize */
+
+.main, 
+.main-header {
+    font-size: 1.6rem;
+}
+
+.perfil-img {
+    max-width: 10rem;
+    border-radius: 100%;
+    
+}
+
+.main-nav {
+    text-align: right;
+    padding: 6.5rem 2.4rem 2.4rem 2.4rem;
+    width: 12em;
+}
+
+.main-nav ul {
+    padding: 0;
+    list-style-type: none;
+}
+
+.main-nav ul a {
+    display: block;
+    padding: 1rem 0;
+    transition: padding-right .2s, background-color .4s;
+    text-decoration: none;
+
+}
+
+.main-nav ul a:hover, 
+.main-nav ul a:focus { /*Quando colocamos o facus, ele faz com que o TAB traga o efeito do hover */
+    background-color: var(--quartenary-color);
+    padding: 1rem ;
+    
+}
+
+li {
+    padding: 3px 0 3px 3px;
+    
+}
+.alternates li {
+    padding: 4px 0 4px 0;
+    border-bottom: 2px solid var(--quartenary-color);
+}
+.main-nav li {
+    padding: 4px 0 4px 0;
+    border-bottom: 2px solid var(--quartenary-color);
+}
+.hightlight {
+    margin: .4em .4em 3em 0em;
+    padding: .1em 0em .1em 2em;
+    border-left: 1px solid var(--primary-color);
+    margin-bottom: 2.2rem;
+}
+.underline {
+    text-decoration: red wavy underline;
+}
+
+.card {
+    max-width: 740px;
+    background-color: var(--secondary-color);
+
+}
+
+.card_content {
+    padding: .5em 1em 1em;
+    
+}
+
+.card_content p,
+.card_title {
+    margin: 0;
+}
+
+.card_title {
+    font-size: 1.75em;
+    margin-bottom: .5em;
+}
+
+
+.row {
+    display: flex;
+    gap: 1.5em;
+    padding: 2.5rem 0 5rem 0;
+    justify-content: space-between ;
+    max-width: 65em;
+    
+    
+}
+.row .row { /*(LA PRA CIMA)*/
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.row > * {
+    /* flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 0%; */
+    flex: 1 0 0%;
+}
+
+.card img {
+    max-width: 100%;
+}
+
+
+.alternates > li:nth-child(2) {
+    border-bottom: 1px solid var(--quintenary-color);
+    border-top: 1px solid var(--quintenary-color);
+    
+} /*  ---------------------ou------------------- */
+
+/* .alternates li {
+    border-bottom: 1px solid;
+    padding: 0;
+    
+}
+.alternates li:last-child {
+    border-bottom: 0;
+    
+} */
+  /*  ---------------------ou------------------- */
+
+/* .alternates li:not(:last-child) {
+    border-bottom: 2px solid;
+} */
+  /*  ---------------------ou------------------- */
+
+.alternates {
+    list-style-type: none;
+    padding-left: 0 ;
+    
+}
+.emoji {
+    list-style-type: "\1F60D" ;
+}
+
+/* usaremos um código e esse código pegamos aqui - https://www.freecodecamp.org/news/all-emojis-emoji-list-for-copy-and-paste/ */
+
+/* --------------FORMULARIOS---------- */
+
+input,
+label,
+textarea,
+select {
+    display: inline-block;
+    width: 100%; /*Vou colocar um "box-sizing", porque se tiver um padding eu não quero que ele exceda a largura de 100%*/
+    box-sizing: border-box;
+}
+
+input[type="radio"],input[type="checkbox"] {
+    width: auto; /*Colocamos "auto" para que venha ficar ainda com os 100% acima*/
+}
+
+input,
+textarea,
+select {
+    background-color: var(--quintenary-color);
+    padding: 1.2rem;
+    border-radius: 5px;
+    margin-bottom: 1.6rem;
+    border: 0;
+}
+
+.btn + .btn /*:not(.btn-full) -- AQUI FULL*/ {
+    margin-left: 2rem ;
+}
+
+.btn {
+    color: var(--quintenary-color);
+    background-color: var(--secondary-color);
+    transition: .5s background-color, .5s color;
+    font-size: 1.6rem;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 1px;
+    /* padding: 1.2em; */
+    padding: .8rem 1.2rem;
+    border-radius: 5px;
+}
+
+ .btn:hover, .btn:focus { /*quando eu colocar o TAB - vai ter o efeito de hover */
+    transition: .5s;
+    color: var(--sextenary-color);
+    background-color: var(--primary-color);
+}
+/*subimos la do lado do (row>*) para fazer uma correção de um padding ao inspecionar -- vai lá pra cima -- (LA PRA CIMA)*/
+
+.btnL {
+    color: var(--quintenary-color);
+    background-color: var(--secondary-color);
+    transition: .5s background-color, .5s color;
+    font-size: 1.6rem;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+ .btnL:hover, .btn:focus { /*quando eu colocar o TAB - vai ter o efeito de hover */
+    transition: .5s;
+    color: black;
+    background-color: rgb(216, 58, 58);
+}
+.row>form{
+    max-width: 30em; /*utilizei para alinhas o "Quiz" com o "Entre em contato"*/
+}
+/* -------------------BOTÕES ----------------------- */
+.btn-stroke {
+    background-color: transparent;
+    
+}
+
+.btn-big {
+    font-size: 1.2em;
+}
+
+.btn-full{
+    display: inline-block;
+    width: 100%;
+    box-sizing: content-box;
+    
+}
+/* Poderia utilizar o AQUI FULL (olha lá em cima)*/
+/*Mas vamos usar...*/
+.btn-full + .btn-full {
+    margin-left: 0;
+    margin-top: 2rem;
+}
+
+/* ------------- TABELAS --------------- */
+
+.table{
+    width: 100%;
+    border-collapse: collapse;
+    
+}
+
+td {
+    padding: 1em;
+   
+}
+thead{
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+td:nth-child(3) {
+    text-align: right;
+}
+
+
+/* TABELA 1 */
+
+.border_row tr:not(:last-child) {
+    border-bottom: 2px solid var(--secondary-color);
+    
+}
+
+/* TABELA 2 */
+
+.background_color {
+    background-color: var(--secondary-color);
+    
+}
+
+/* TABELA 3 */
+
+.separacao {
+    border-right: 1px solid var(--quintenary-color);
+}
+.padd {
+    margin-bottom: 1em;
+}
+
+/* --------ícones 1° tipo com fontawesome----------- */
+
+.fa-youtube {
+    color: rgb(252, 28, 28);
+    padding-right: 5px;
+    
+}
+.fa-instagram {
+    color: rgb(188, 172, 202);
+    padding-right: 5px;
+}
+.fa-twitter {
+    color: rgb(28, 207, 252);
+    padding-right: 5px;
+}
+.fa-linkedin-in {
+    color: rgb(28, 106, 252);
+    padding-right: 5px;
+}
+.p_icones {
+    margin-top: 3em;
+   
+}
+.p_icones a{
+    padding-right: 1em;
+    transition: color .5s;
+    text-decoration: none;
+}
+
+/* --------ícones 2° tipo de mais recomendado - SVG----------- */
+
+.link_icon{
+    display: inline-block;
+    margin-right: 3rem;
+    transition: color .2s;
+    text-decoration: none;
+    
+}
+.link_icon svg{
+    width: 4rem;
+    height: 4rem;
+    fill: currentColor;
+    vertical-align: middle;
+    display: inline-block;
+    margin-right: 1rem;
+}
+
+
+.link_icon:hover{
+    color: var(--primary-color);
+    transform: scale(1.1);
+    
+}

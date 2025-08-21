@@ -1,0 +1,17 @@
+p::first-letter {
+    font-size: 3em;
+    float: left;
+    margin-right: .2em;
+    line-height: 1em;
+}
+
+p::first-line {
+    color: blue;
+}
+
+/* Quando eu seleicono com o mouse clicado e arrasta, fica com um background em azul, porém posso mudar essa cor se quiser. - ::selection */
+
+::selection {
+    background-color: blueviolet;
+    color: aqua;
+}

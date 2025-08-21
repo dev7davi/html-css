@@ -1,0 +1,37 @@
+:root {
+    --primary-color: #612674;
+}
+/* Foi colocado no root já, devido ser a cor primaria do site. A predominante. */
+
+html {
+    font-family: sans-serif;
+    font-size: 62,5%
+}
+
+.maxwidth {
+    max-width: 70.25em;
+    /* Vou tranformar em "EM" irá ficar de 1124px para 70.25 */
+    /* 1124 divido por 16 */
+    background-color: #612674;
+}
+
+/* -------------------------------------------- */
+
+.top_header {
+    text-align: center;
+}
+
+.top_header_nav {
+    background-color: var(--primary-color);
+}
+
+.top_header_nav ul {
+    list-style-type: none;
+    padding: 0;
+    /* Ele zerou o padding , pois não estava totalmente centralizado como solicitamos em .top_header */
+    
+}
+.top_header_nav a {
+    text-decoration: none;
+    color: white;
+}

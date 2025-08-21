@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>My Components</title>
+    <link rel="stylesheet" href="css/normalize">
+    <!-- <link rel="stylesheet" href="formularioEU.css"> -->
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="#"><img src="perfil.jpeg" alt="Davi de Almeida Silva" class="perfil-img">
+            </a>
+
+            <ul>
+                <li><a href="mycomponets.html">Home</a></li>
+                <li><a href="tipografia.html">Tipografia</a></li>
+                <li><a href="cards.html">Cards</a></li>
+                <li><a href="listas.html">Listas</a></li>
+                <!-- <li><a href="formularioEU.html">Formulário</a></li> -->
+                <li><a href="botoes.html">Botões</a></li>
+                <li><a href="tabelas.html">Tabelas</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+<!--      -------------------------------------------------------------------       -->
+
+    <main class="main">
+        <h1>My Components</h1>
+
+        
+        <section>
+            <h2>Entre em contato</h2>
+            <form action="#" method="post">
+                <fieldset>
+
+                    <!-- NOME -->
+                    <legend>Nome</legend>
+                    <!-- <label for="name">Nome</label> -->
+                    <input type="text" id="name" name="name" placeholder="Nome completo" required autocomplete="name">
+
+                    <!-- EMAIL -->
+
+                    <legend>Email</legend>
+                    <input type="email" id="email" name="email" placeholder="exemplo@exemplo.com" required autocomplete="email">
+
+                    <!-- MENSAGEM -->
+
+                    <legend>Digite sua mensagem</legend>
+                    <input type="text" id="msg" name="msg" required >
+
+                    <!-- ENVIAR -->
+
+                    <input type="submit" value="Enviar">
+                
+                </fieldset>
+            </form>
+        </section>
+
+        <div>
+            <details>
+                <summary>Mais informações</summary>
+                <p>Endereço 1234 Somewhere Rd. Nashville, TN 00000 United States</p>
+                <p>Telefone: 000 000 000</p>
+                <p>Email - email@server.com</p>
+            </details>
+        </div>
+
+        
+        <section>
+            <h3>Quiz</h3>
+
+            <div>
+            <select name="linguagem" id="linguagem">
+                <fieldset>
+
+                    <option value="selecione">Selecione</option>
+                    <option value="C++">C++</option>
+                    <option value="Ruby">Ruby</option>
+                    <option value="Javascript">Javascript</option>
+                    <option value="Python">Python</option>
+                    <option value="Java">Java</option>
+                
+                </fieldset>
+            </select>
+            </div>
+
+            <div>
+                <fieldset>
+
+                    Baixa Prioridade <input type="checkbox" name="baixa" value="alta prioridade">
+                    Média Prioridade <input type="checkbox" name="média" value="alta prioridade">
+                    Alta Prioridade <input type="checkbox" name="alta" value="alta prioridade">
+                
+                </fieldset>
+                <fieldset>
+
+                    <input type="checkbox"> Envie-me uma cópia
+                    <input type="checkbox"> Sou um humano
+                                    
+                </fieldset>
+            </div>
+
+            <div>
+
+                <fieldset>
+                    <input type="submit" value="Limpar">
+                    <input type="submit" value="Enviar">
+                </fieldset>
+               
+            </div>
+
+        </section>
+
+    </main>
+</body>
+</html>

@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.hb a {
+    color: #fff;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.hb a:hover {
+    opacity: .7;
+}
+
+.hb .logo {
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+.hb  nav {
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 15vh; 
+    /* Usando o VH eu consigo colocar além do 100 (100%), eu posso definir uma altura com ele, que seria até mais viável. Porque com isso , voc~e vai observar que o *main está com 85vh, ou seja , completando o 100vh = 85vh + 15vh. */
+}
+
+main{
+    background: url(psychedelic-paper-shapes-with-copy-space.jpg) no-repeat center center;
+    background-size: cover;
+    height: 100vh;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+}
+
+.nav-list li {
+    letter-spacing: 3px;
+    margin-left: 32px;
+
+}
+
+/* --- Comentário 1 ---- Começando responsividade */
+
+.mobile-menu {
+    display: none;
+    cursor: pointer;
+}
+
+.mobile-menu div {
+    width: 32px;
+    height: 2px;
+    background-color: #fff;
+    margin: 8px;
+    transition: .3s;
+}
+
+@media screen and (max-width: 950px) {
+    body {
+        overflow-x: hidden;
+        /* Colocamos o transform, porém sem esse body aqui o menu ficou a vista só que pra fora a viewport , fazendo com que tenhamos um scroll horizontal, então para corrigir, colocamos o overflow.
+        Diante disso , quando eu ativar (clicar no menu) eu quero que aquilo que está *escondido na lateral (que saiu fora da tela) possa aparecer e voltar especificamente para baixo dos 3 pontos  ( hamburguer ) - então vou usar lá em baixo - .nav-list.active {
+          transform: translatex(0)
+        }*/
+    }
+    .nav-list {
+        position: absolute;
+        top: 15vh;
+        right: 0;
+        width: 50vw;
+        height: 100vh;
+        background-color: black;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around ;
+        /* finalizamos a nav-list  -  .nav-list li  -  .mobile-menu  Porém agora iremos colocar aqui e verá a diferença - O que faremos é colocar o tranform , pois com ele queremos que ao clicar venha aparecer e não quando não clicar. */
+        transform: translateX(100%);
+        transition: transform .3s ease-in;
+    }
+    .nav-list li {
+        margin-left: 0;
+        opacity: 100%;
+
+    }
+    .mobile-menu {
+        display: inline-block;
+    }
+
+    .nav-list.active {
+        transform: translatex(0);
+
+        
+    }
+    /* esse - .active - vamos usar no JS */
+    @keyframes navLinkFade {
+        from {
+            opacity: 0;
+            transform: translateX(50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    .mobile-menu.active .line1 {
+        transform: rotate(-45deg) translate(-8px, 8px);
+    }
+    .mobile-menu.active .line2 {
+        opacity: 0;
+    }
+    .mobile-menu.active .line3 {
+        transform: rotate(45deg) translate(-5px, -7px);
+    }
+}

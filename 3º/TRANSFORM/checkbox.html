@@ -1,0 +1,128 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Checkbox</title>
+
+    <style>
+
+        /* input[type=checkbox]+label span {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background-color: rgb(180, 133, 224);
+            
+
+        } 
+        /* Ele vai selecionar o irmão mais novo que o mais velho (label) , porém tem o span que é o descendente do label */
+
+        /* ------------------------------------------------------------------- */
+
+        /* label span{
+            margin: 0 5px 0 10px;
+            display: inline-block;
+            width: 15px;
+            height: 15px;
+            background-color: blueviolet;
+        } 
+        input[type="checkbox"] {
+            display: none;
+        }
+        input[type=checkbox]:checked+label span {
+            height: 5px;
+            width: 10px;
+            border-left: 2px solid black;
+            border-bottom: 2px solid black;
+            transform: rotate(-45deg);
+            transform-origin: 0 100%;
+            background: none;
+        } */
+            
+        /* -------------------------------------------------------------------- */
+
+        /* label span {
+            display: inline-block;
+            width: 25px;
+            height: 25px;
+            background-color: red;
+        }
+
+        input[type="checkbox"]:checked + label span {
+            background-color: blue;
+            
+        }
+
+        input[type="checkbox"]:checked + label span::before {
+            content: "";
+            display: block;
+            width: 10px;
+            height: 5px;
+            margin: 10px 6px;
+            border: 5px solid rgb(255, 255, 255);
+            border-top: transparent;
+            border-right: transparent;
+            transform: translate(5px) rotate(-45deg);
+            transform-origin: 0 100%;
+            
+        }
+        input[type="checkbox"] {
+            display: none;
+        } */
+
+        /* -------------------------------------------------------------------- */
+
+        label span {
+            display: inline-block;
+            width: 25px;
+            height: 25px;
+            background-color: red;
+        }
+
+        input[type="checkbox"]:checked + label span {
+            background-color: blue;
+            position: relative;
+        }
+
+        input[type="checkbox"]:checked + label span::before {
+            content: "";
+            display: block;
+            border: 2px solid rgb(255, 255, 255);
+            position: absolute;
+            top:2px ;
+            right:8px ;
+            bottom:8px ;
+            left:10px ;
+            transform: rotate(45deg);
+            border-left-color: transparent;
+            border-top-color: transparent;
+            
+            
+        }
+        input[type="checkbox"] {
+            display: none;
+        } 
+
+    </style>
+</head>
+<body>
+    
+    <h1>Checkbox</h1>
+
+    <input type="checkbox" name="html" id="html" checked>
+    <label for="html">
+        <span></span>
+        HTML
+    </label>
+    <input type="checkbox" name="css" id="css">
+    <label for="css">
+        <span></span>
+        CSS
+    </label>
+    <input type="checkbox" name="js" id="js">
+    <label for="js">
+        <span></span>
+        JavaScript
+    </label>
+
+</body>
+</html>

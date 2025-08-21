@@ -1,0 +1,182 @@
+/* @media screen and (min-width:400px) and (orientation:landscape) {
+  
+
+html {
+    font-size: 62,5%;
+    background-color: #ccc;
+    
+}
+
+body {
+    min-width: 20em;
+
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+
+}
+.div_content {
+    margin: .5em;
+}
+.div_content img{
+    width: 10rem;
+    height: 8rem;
+    box-shadow: 1px 1px 1px 1px black;
+       
+}
+
+.a_content p {
+    margin-bottom: .5em;
+}
+
+.btn {
+    color: white;
+    background-color: rgb(88, 88, 230);
+    border-radius: .2rem;
+    box-shadow: 1px 1px 1px 1px black;
+    cursor: pointer;
+}
+}
+
+@media screen and (max-width:400px) and (orientation:portrait) {
+    
+body {
+    width: 300px;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.div_content {
+    margin: .5em;
+}
+.div_content img{
+    width: 10rem;
+    height: 8rem;
+    box-shadow: 1px 1px 1px 1px black;
+       
+}
+
+.a_content p {
+    margin-bottom: .5em;
+}
+
+.btn {
+    color: white;
+    background-color: rgb(88, 88, 230);
+    border-radius: .2rem;
+    box-shadow: 1px 1px 1px 1px black;
+    cursor: pointer;
+}
+} */
+
+/* -------------------- curso --------------------- */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+/* Caso tenha um espaço bottom entre a imagem e o texto, é porque a imagem é um elemento de linha. Então devemos transformar em elemento de bloco. 
+
+.card_header img {
+    display: block;
+}
+    */
+.card_header img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 20em;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card_body {
+    padding: 1em;
+    background-color: #ccc;
+    box-sizing: border-box;
+    flex-grow: 1; /*Coloquei aqui para que o fundo cinza pegasse 100% da página*/
+}
+/* explicando o border acima.: O que nós desejamos é uma responsividade , aonde o conteudo venha  ser "expremido", com o content-box , não daria certo, pois ele respeito o tamanho do conteudo, e não se adapta. Já quando colocamos o border-box, ele vai dar a possibilidade de modelar o conteudo e o padding/width/height que formos trabalhar continuarão com suas medidas fixas só que de acordo com o device que estiver acessando. */
+
+.card_btn {
+    text-decoration: none;
+    text-transform: uppercase;
+    background-color: #5f5d5d;
+    padding: .75em 1em;
+    color: white;
+    /* Se eu deixar dessa forma e não colocar o display a seguir, o meu link ficará como elemento de row (linha), consequentemente ele ignora a margin que está aqui em baixo no ".card_body p", ficando "por cima", para tal correção e para que obedeça essa margin coloco o "display: inline-block" se eu colocasse só block ele iria até obedecer a margin , mas iria tomar todo o espaço da largura como um bloco faz de padrão. E ja que eu quero que ele obedeça , mas também continue como um elemento de linha. DISPLAY: INLINE-BLOCK.*/
+    display: inline-block;
+}
+.card_body p{
+    margin: 0 0 1em;
+    
+}
+
+
+/* ---------------------- ATÉ AQUI TROUXE A RESPONSIVIDADE DE CERTA FORMA, PORM VAMOS AGORA TRABALHAR COM COM A "MEDIA QUERIES" --------------------------------*/
+
+.card_wrapper, 
+main {
+    container-type: inline-size; /* Aqui eu "carimbei" meu .card_wrapper, tranformando ele em um container aonde vou me guiar substituindo o @media screen */
+}
+.card_wrapper {
+    container-name: cardWrapper;
+}
+.main {
+    container-name: main;
+}
+
+
+/* @media screen and (min-width: 50em) and (orientation:landscape) {  */
+
+@container cardWrapper (min-width: 50em) { /*Aqui eu mudei a minha "pesquisa" da viewport (@media screen) para o este container que acabei de criar*/    
+    
+    .card {
+        flex-direction: row;
+    }
+
+    .card_header img {
+        max-height: initial;
+    }
+    
+}
+
+/* -------------------------------------------------------------------------------- */
+/* ----------------------CONTINUAÇÃO SEM MEDIA--------------------- */
+
+.cards_container {
+    display: flex;
+    gap: 1em;
+    flex-direction: column;
+}
+
+@container main (min-width: 70em) {
+
+    .cards_container {
+        flex-direction: row;
+    }
+    .card_wrapper {
+        flex-grow: 1;
+    }
+    
+}
+/* No caso aqui eu não quero consultar o tamanhon da minha viewport , como a "media querie" tem como padrão. Então por isso que ele colocou o card_wrapper , pois a imagem ficou na lateral só que expremida. Para que eu venha definir se ela vai ficar embaixo dotexto, em cima ou na lateral, iremos trabalhar com UMA COISA NOVA NO CSS --------------- CONTAINER -------*/
+
+/* ------------ CONTAINER ------------ */
+
+/* linha 133 */

@@ -1,0 +1,80 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+button{
+    background-color: #6b6666;
+    color: white;
+    border: none;
+    padding: 1em;
+    margin-bottom: .5em
+}
+
+button:disabled {
+    opacity: .5;
+}
+/*Ppsso formatar um parágrafo vazio com ":empty"*/
+/* È bem útil em tabelas */
+p:empty::before{
+    content: "parágrafo vazio!!";
+
+}
+/* Ele faz com quando eu der o TAB ele tenha o foco na minha li* */
+a:focus {
+    background-color: red;
+}   
+a:hover {
+    background-color: rgb(109, 42, 42);
+}   
+/* ------------------------------- */
+/* read-write = selecionar todos os que podem ser editados */
+input[type="text"]:read-write  {
+    background-color: #a39c9c;
+    border: none;
+    padding: .5em;
+}
+/* read-only = selecionar todos os que não podem ser editados*/
+input[type="text"]:read-only  {
+    background-color: #8b0e0e;
+    border: none;
+    padding: .5em;
+}
+
+input[type="text"]:disabled  {
+    
+    border: 10px solid rgb(196, 10, 196);
+    padding: .5em;
+}
+
+input[type="text"]:read-only:not(:disabled)  {
+    border: 5px solid #0e168b;
+    padding: .5em;
+}
+input[type="text"]::placeholder {
+    color: aquamarine;
+    font-weight: bold;
+}
+/* Quando o placeholder estiver vazio eu utilizo essa pseudo-classe : ":placeholder-shown */
+
+input[type="text"]:placeholder-shown{
+    background-color: #b4be1a;
+}
+
+/* /////////// selecionar o paragrafo que é o unico filho (dentre os irmãos - se tiver um <br> já não funciona) de um Pai /////////// */
+
+p:only-child {
+    background-color: #8b0e0e;
+}
+
+p:read-write {
+    color: #353fca;
+    border-bottom: 2px solid #0d19c4;
+}
+/* PAra que eu possa estar selecionando todas as minhas TAGS que possuem um ID, eu uso ":target" */
+/* Quando eu clico em um fica borda em outro e vice-versa */
+div:target {
+    border: 3px solid #ccc;
+}

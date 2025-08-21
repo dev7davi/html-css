@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Fit-content</title>
+    <link rel="stylesheet" href="Fit.css">
+
+    <style>
+        .container{
+            border: 2px solid black;
+            padding: 16px;
+            width: 300px;
+            margin-bottom: 50px;
+        }
+        .item {
+            background-color: blueviolet;
+            margin-bottom: 10px;
+            padding: 5px;
+
+        }
+        .fit-content .item {
+            width: fit-content;
+
+        }
+        .min-content .item {
+            width: min-content;
+
+        }
+        .max-content .item {
+            width: max-content;
+            
+        }
+    </style>
+
+</head>
+<body>
+    <div class="container fit-content">
+        <div class="item">lorem</div>
+        <div class="item">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti, quis.</div>
+        <div class="item">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quas cum consectetur molestias consequatur earum, beatae nihil maxime quibusdam, aspernatur officiis nulla eaque, perferendis tenetur! Necessitatibus.</div>
+        <div class="item">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad magnam pariatur consequuntur. Ratione quod eaque dolore asperiores dolorum labore officiis? Odit provident maxime fugiat consequuntur id architecto debitis ratione sunt itaque ipsa deleniti, minus mollitia iste eaque eum beatae omnis voluptatem aliquam incidunt vero sed quas expedita! Voluptas assumenda, minima corrupti reprehenderit neque ex at et ipsum facilis dolores delectus ducimus ut doloribus maxime possimus in nihil soluta. Iusto eum quasi delectus corporis reiciendis voluptate.</div>
+    </div>
+    <div class="container min-content">
+        <div class="item">lorem</div>
+        <div class="item">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti, quis.</div>
+        <div class="item">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quas cum consectetur molestias consequatur earum, beatae nihil maxime quibusdam, aspernatur officiis nulla eaque, perferendis tenetur! Necessitatibus.</div>
+        <div class="item">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad magnam pariatur consequuntur. Ratione quod eaque dolore asperiores dolorum labore officiis? Odit provident maxime fugiat consequuntur id architecto debitis ratione sunt itaque ipsa deleniti, minus mollitia iste eaque eum beatae omnis voluptatem aliquam incidunt vero sed quas expedita! Voluptas assumenda, minima corrupti reprehenderit neque ex at et ipsum facilis dolores delectus ducimus ut doloribus maxime possimus in nihil soluta. Iusto eum quasi delectus corporis reiciendis voluptate.</div>
+    </div>
+    <div class="container max-content">
+        <div class="item">lorem</div>
+        <div class="item">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti, quis.</div>
+        <div class="item">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quas cum consectetur molestias consequatur earum, beatae nihil maxime quibusdam, aspernatur officiis nulla eaque, perferendis tenetur! Necessitatibus.</div>
+        <div class="item">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad magnam pariatur consequuntur. Ratione quod eaque dolore asperiores dolorum labore officiis? Odit provident maxime fugiat consequuntur id architecto debitis ratione sunt itaque ipsa deleniti, minus mollitia iste eaque eum beatae omnis voluptatem aliquam incidunt vero sed quas expedita! Voluptas assumenda, minima corrupti reprehenderit neque ex at et ipsum facilis dolores delectus ducimus ut doloribus maxime possimus in nihil soluta. Iusto eum quasi delectus corporis reiciendis voluptate.</div>
+    </div>
+
+
+    
+</body>
+
+</html>

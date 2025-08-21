@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meter and Progress</title>
+</head>
+<body>
+    <h1>Meter</h1>
+
+    <label for="combustivel">Nível de combustível</label>
+    <meter id="combustivel" max="100" low="30" high="70" value="55" optimum="95"></meter>
+
+    <h1>Progress</h1>
+
+    <label for="progresso">Progresso
+        <progress id="progresso" max="100" value="70"> 70% </progress>
+    </label>
+
+    <form oninput="result.value = a.value*b.value">
+        <input type="number" name="a" id="a"> X
+        <input type="number" name="b" id="b"> =
+        <output name="result" for="a b"></output>
+    </form>
+    <br>
+    <form oninput="result.value = a.value/b.value">
+        <input type="number" name="a" id="a"> /
+        <input type="number" name="b" id="b"> =
+        <output name="result" for="a b"></output>
+    </form>
+    <br>
+    <form oninput="result.value = a.value/b.value*c.value">
+        <input type="number" name="a" id="a"> /
+        <input type="number" name="b" id="b"> *
+        <input type="number" name="c" id="c"> =
+        <output name="result" for="a b c"></output>
+    </form>
+    
+</body>
+</html>

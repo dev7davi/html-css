@@ -1,0 +1,180 @@
+:root {
+    --primary-color: #FF7833;
+    --secondary-color: #31333B;
+    --terciary-color: #E7E7E7;
+    --quartenary-color: #4f515a;
+    --quintenary-color: #bebfc7;
+    /* Essas são as cores que iremos usar */
+}
+html {
+    font-size: 62.5%;
+    
+}
+
+body {
+    display: flex;
+    margin: 0;
+    color: var(--terciary-color);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    line-height: 1.7; /*Espaçamento de linhas*/
+    
+}
+h1 {
+    font-size: 4rem;
+    color: var(--quintenary-color);
+    margin: 2.4rem 0 3rem 0 ;
+}
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--primary-color);
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.main-header {
+    flex: 0 /*vai expandir 0*/ 0 /*vai diminuir 0*/ 26rem;  /* flex: (flex-grow) (flex-shrink) (flex-basis); */
+    /*width: 260px; /*Colocamos 260px, devido no modelo estar 260px se inspecionarmos*/
+    background-color: var(--secondary-color);
+    
+}
+/* Vou falar para o meu "main" que ele deve crescer e completar o espaço que está faltando. Já para o meu "main-header" ao contrário...não quero que você saia da medida do width*/
+.main {
+    flex: 1 0; /*Estou dizendo: quero que vocÊ expanda, porém não diminua e sem nenhum fim (vai até onde dá na viewport*/
+    
+    background-color: var(--quartenary-color);
+    padding: 6.5rem 6rem 7.5rem;
+}
+
+/* Vimos que ao inspecionar o tamanho da fonte , eu posso voltar para 1.6rem, pois os tamanhos se adequaram ao normalize */
+
+.main, 
+.main-header {
+    font-size: 1.6rem;
+}
+
+.perfil-img {
+    max-width: 10rem;
+    
+}
+
+.main-nav {
+    text-align: right;
+    padding: 6.5rem 2.4rem 2.4rem;
+}
+
+.main-nav ul {
+    padding: 0;
+    list-style-type: none;
+}
+
+.main-nav ul a {
+    display: block;
+    padding: 1.2rem 0;
+    transition: padding-right .2s, background-color .4s;
+
+}
+
+.main-nav ul a:hover, 
+.main-nav ul a:focus { /*Quando colocamos o facus, ele faz com que o TAB traga o efeito do hover */
+    background-color: var(--quartenary-color);
+    padding: 1.2rem ;
+    
+}
+
+li {
+    padding: 4px 0 4px 0;
+    border-bottom: 2px solid var(--quartenary-color);
+}
+.hightlight {
+    margin: .4em .4em 3em 0em;
+    padding: .1em 0em .1em 2em;
+    border-left: 1px solid var(--primary-color);
+    margin-bottom: 2.2rem;
+}
+.underline {
+    text-decoration: red wavy underline;
+}
+
+.card {
+    max-width: 740px;
+    background-color: var(--secondary-color);
+
+}
+
+.card_content {
+    padding: .5em 1em 1em;
+    
+}
+
+.card_content p,
+.card_title {
+    margin: 0;
+}
+
+.card_title {
+    font-size: 1.75em;
+    margin-bottom: .5em;
+}
+
+
+.row {
+    display: flex;
+    gap: 1.5em;
+    padding: 2.5rem 0 5rem 0;
+    justify-content: space-between ;
+    max-width: 65em;
+    
+    
+}
+
+.row > * {
+    /* flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 0%; */
+    flex: 1 0 0%;
+}
+
+.card img {
+    max-width: 100%;
+}
+
+
+.alternates > li:nth-child(2) {
+    border-bottom: 1px solid var(--quintenary-color);
+    border-top: 1px solid var(--quintenary-color);
+    
+} /*  ---------------------ou------------------- */
+
+/* .alternates li {
+    border-bottom: 1px solid;
+    padding: 0;
+    
+}
+.alternates li:last-child {
+    border-bottom: 0;
+    
+} */
+  /*  ---------------------ou------------------- */
+
+/* .alternates li:not(:last-child) {
+    border-bottom: 2px solid;
+} */
+  /*  ---------------------ou------------------- */
+
+.alternates {
+    list-style-type: none;
+    padding-left: 0 ;
+    
+}
+.emoji {
+    list-style-type: "\1F60D" ;
+}
+
+/* usaremos um código e esse código pegamos aqui - https://www.freecodecamp.org/news/all-emojis-emoji-list-for-copy-and-paste/ */

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Transition</title>
+
+<style>
+
+    div {
+        --anima: cubic-bezier(.31,1.44,.92,.06);
+
+        transition: width .5s var(--anima) 0s /*não precisa colocar o 0s, pois já é padrão*/ , height 1s var(--anima) .3s , backgroun-solor .5s var(--anima);
+    }
+    div:hover {
+        width: 500px;
+        height: 500px;
+        background-color: blue;
+        
+    }
+    /* ------------------------------------------------REGRAS GERAIS--------------------------------------------------------*/
+
+    /* TRANSIÇÃO É SÓ PARA VALOR NUMERICO E NÃO "FONT-FAMILY" QUE SERIA LETRAS --- DIPLAY:NONE PARA DISPLAY:FLEX TAMBÉM NÃO */
+    /* EXISTEM ALGUMAS PROPIEDADES QUE USAM DE FORMA NUMÉRICA E NÃO PRECISA COLOCAR O "0", PORÉM PARA TRANSIÇÃO PRECISA */
+
+
+</style>
+
+</head>
+<body>
+    <div>Davi</div>
+    
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content=""width=device-width, initial-scale="1.0">
+    <title>Lista de Contatos</title>
+
+<style>
+    /* Entendendo que o elemento PAI do body , ou melhor, da pagina é o html, para que heigth funcione corretamente , preciso colocar 100% no html e body como abaixo*/
+    html, body {
+        height: 100% ;
+    }
+
+    body {
+    background-color: rgb(24, 163, 173);
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.main-title {
+    color: #fcfcfc;
+}
+.list-wrapper{
+    background-color: white;
+    /*Quando eu coloco que quero na minha div tantos porcento que ela ocupe no browser, devo colocar também o máximo que ela pode alcançar nesse 90%; No caso, foi colocar max-width*/
+    width: 90%;
+    max-width: 500px;
+    max-height: 400px;/* Colocando a altura máxima*/
+    overflow-y: auto;/* Colocando uma barra de rolagem na parte vertical apenas (y) */
+    border-radius: 5px;/* Colocando uma borda */
+    box-shadow: 0 2px 10px rgba(0,0,0,.2);/* Colocando uma sombra na "caixa" - semelhante a função do text-shadow - foca no shadow kk*/
+}
+
+.list{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.list-item {
+    display: flex;
+    border-bottom: 1px solid #eee;
+    padding: 16px;
+    
+}
+/*Pode ser aplicado o hover em qualquer TAG , não precisa somente ser a "a" como no caderno*/
+.list-item:hover {
+    background-color: #f3eeee;
+}
+
+.list-item__imagem img{
+    width: 80px;
+    border-radius: 50%;
+}
+.list-item__content {
+    padding: 0 20px;
+    flex-grow: 1; /* Quando colocado você vai tirar o espaço que está sobrando ao lado direiro do (delete e edit) para que os empurre para a direita e esse espaço venha entrar/somar no espaço do list-item__content*/
+
+}
+.list-item__name {
+    font-size: 24px;
+    color: #385555;
+    margin-top: 0;
+    
+}
+.list-item__email {
+    color: #aaa;
+    margin: 5px 0 0;
+}
+.list-item__action {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    /* Vamos trabalhar com a opacidade - valor "0" é invisivel*/
+    opacity: 0;
+    
+}
+
+/* Quando eu quero passar o mouse em cima e aparecer outra cor, ou alguma movimentação, o meu "list-item__action" venha aparecer*/
+.list-item:hover .list-item__action {
+    
+    opacity: .3;
+}
+
+
+</style>
+
+</head>
+<body>
+    <h1 class="main-title">Lista de Contatos</h1>
+      <div class="list-wrapper">
+        <ul class="list">
+            <li class="list-item">
+                <div class="list-item__imagem">
+                    <img src="../FOTOS/LEGO3.jpeg" alt="Adam Weaver">
+                </div>
+                <div class="list-item__content">
+                    <p class="list-item__name">
+                        Adam Weaver  
+                    </p>
+                    <p class="list-item__email">adam.weaver@example.com
+                    </p>
+                </div>
+                <div class="list-item__action">
+                    <a href="#"><img src="../FOTOS/LIXEIRA.jpeg" alt="Delete"></a>
+                    <a href="#"><img src="../FOTOS/EDITARBOTAO.jpeg" alt="Edit"></a>
+                </div>
+            </li>
+            <li class="list-item">
+                <div class="list-item__imagem">
+                    <img src="../FOTOS/LEGO4.jpeg" alt="Adam Weaver">
+                </div>
+                <div class="list-item__content">
+                    <p class="list-item__name">
+                        Brennan George  
+                    </p>
+                    <p class="list-item__email">
+                        brennan.george@example.com
+                    </p>
+                </div>
+                <div class="list-item__action">
+                    <a href="#"><img src="../FOTOS/LIXEIRA.jpeg" alt="Delete"></a>
+                    <a href="#"><img src="../FOTOS/EDITARBOTAO.jpeg" alt="Edit"></a>
+                </div>
+            </li>
+            <li class="list-item">
+                <div class="list-item__imagem">
+                    <img src="../FOTOS/LEGO5.jpeg" alt="Adam Weaver">
+                </div>
+                <div class="list-item__content">
+                    <p class="list-item__name">
+                        Troy Butler 
+                    </p>
+                    <p class="list-item__email">
+                        troy.butler@example.com
+                    </p>
+                </div>
+                <div class="list-item__action">
+                    <a href="#"><img src="../FOTOS/LIXEIRA.jpeg" alt="Delete"></a>
+                    <a href="#"><img src="../FOTOS/EDITARBOTAO.jpeg" alt="Edit"></a>
+                </div>
+            </li>
+            <li class="list-item">
+                <div class="list-item__imagem">
+                    <img src="../FOTOS/LEGO6.jpeg" alt="Adam Weaver">
+                </div>
+                <div class="list-item__content">
+                    <p class="list-item__name">
+                        Isobel Lewis 
+                    </p>
+                    <p class="list-item__email">
+                        isobel.lewis@example.com
+                    </p>
+                </div>
+                <div class="list-item__action">
+                    <a href="#"><img src="../FOTOS/LIXEIRA.jpeg" alt="Delete"></a>
+                    <a href="#"><img src="../FOTOS/EDITARBOTAO.jpeg" alt="Edit"></a>
+                </div>
+            </li>
+            <li class="list-item">
+                <div class="list-item__imagem">
+                    <img src="../FOTOS/LEGO7.jpeg" alt="Adam Weaver">
+                </div>
+                <div class="list-item__content">
+                    <p class="list-item__name">
+                        Lisa Garcia  
+                    </p>
+                    <p class="list-item__email">
+                        lisa.garcia@example.com
+                    </p>
+                </div>
+                <div class="list-item__action">
+                    <a href="#"><img src="../FOTOS/LIXEIRA.jpeg" alt="Delete"></a>
+                    <a href="#"><img src="../FOTOS/EDITARBOTAO.jpeg" alt="Edit"></a>
+                </div>
+            </li>
+            <li class="list-item">
+                <div class="list-item__imagem">
+                    <img src="../FOTOS/LEGO8.jpeg" alt="Adam Weaver">
+                </div>
+                <div class="list-item__content">
+                    <p class="list-item__name">
+                        Carolyn Silva  
+                    </p>
+                    <p class="list-item__email">
+                        carolyn.silva@example.com
+                    </p>
+                </div>
+                <div class="list-item__action">
+                    <a href="#"><img src="../FOTOS/LIXEIRA.jpeg" alt="Delete"></a>
+                    <a href="#"><img src="../FOTOS/EDITARBOTAO.jpeg" alt="Edit"></a>
+                </div>
+            </li>
+        </ul>
+      </div>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,88 @@
+html,
+body {
+    min-height: 100%;
+    
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(../Imagens71/bg-2.jpg);
+    background-repeat:no-repeat ;
+
+    /* O safado voltou no final aqui e colocou 100% no background-size, como eu tinha colocado antes */
+    background-size: 100%;
+
+    /*background-size: contain;*/ 
+    /*Estava como "cover" troquei para contain*/ /*Conforme temos muito conteudo dando a barra de scroll, eu coloquei esse contain porque lá pra frente não vai mais precisar*/
+
+    background-color: #ccc; /*colocou um color*/
+
+     
+}
+.hero {
+    padding: 1px; /* colocou para que pudesse colocar uma margem no hero-content*/
+
+}
+.hero-content {
+    margin: 100px auto 0;
+    width: 80%;
+    color: white;
+    text-align: center; /* Não precisa toda vez utilizar o display:flex , pois apenas é texto , então utiliza esse sacola!*/
+}
+.hero-content h1{
+    text-transform: uppercase;
+    font-size: 56px;
+    text-shadow: 2px 2px 2px black;
+    margin-bottom: 0;
+}
+.hero-content p{
+    background-color: rgba(0,0,0, .7);
+    font-size: 18px;
+    padding: 16px;
+    display: inline-block;
+    border-bottom: 3px solid; /*Não preciso colocar a cor "white", pois ela herdou a cor da fonte*/
+
+}
+/* Section é o meu flex-container e cada article é meus flex-items*/
+.content-section{
+    display: flex;
+    flex-wrap: wrap; /*ele quebra pra mim, mas preciso de uma largura */
+    width: 860px;
+    /*Quero também que ele se alinhe*/
+    margin: auto;
+    /*Porque está quebrando em duas colunas?*/
+    /*Cada um dos cards , tem uma tamanho pré-definido. Sendo assim , eles não cabem desses 860px - se você colcoar um background-color, vai identificar.*/
+    /*Devido a isso, ja comece a pensar em uma adequação de espaço - tipo flex-grow / flex-basis etc*/
+    background-color: rgb(255, 255, 255);
+    gap: 16px;
+    padding: 16px;
+    margin-top: 16px;
+
+}
+.card {
+    flex-basis: 250px;
+    /*vou colocar um outline para enxergar*/
+    /*outline: 2px solid blue;*/
+    /*cada card precisa de uma parcela desse espaço que está sobrando do lado direito*/
+    flex-grow: 1;
+    /*Por mais que o flex-basis esteja com 250px, a minha imagem possue 300px, não cabendo 3 lado a lado*/
+    /*Porém para que eu adeque/force com que entre 3 lado a lado eu vou trabalhar em cima da imagem , fazendo com que eu coloque ela coo 100% [.card img]*/
+}
+.card img {
+    width: 100%;/*forcei a imagem a ter uma largura 100% - faça o text mudando o flex-basis para menos - ele vai se adequando - ele meio que ocupa a totalidade*/
+
+    /*111111*/
+    display: block;
+}
+.card p{
+    background-color: #393535;
+    margin: 0;
+    color: white;
+    padding: 8px;
+    /*Porque ele tem o espaçamento de pararmos por aqui?*/
+    /* O meu elemento (imagem) ele é uma linha, então é como ele possui-se um espaço entre uma palavra e outra*/
+    /*Pensando nisso, temos que transformar em bloco - que aii vai encostar, obedecendo a margin:0 111111*/
+
+}
+

@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ccc;
+    
+}
+.hero {
+    /*../ - esse ponto ponto traço serve para indicar a pasta anterior , indo para o verdadeiro diretório das imagens para localiza-las */
+    background-image: url(../FOTOS/WhatsApp\ Image\ 2024-06-16\ at\ 14.42.03.jpeg) ;
+    height: 500px;
+    background-size: cover;
+    background-position: right center;
+    /*Foi colocado esse "padding" para que a margem de cima do cabeçalho principal fosse retirada (macete)*/
+    padding-top: 1px;
+    
+    
+  
+}
+.hero-content {
+    width: 80%;
+    margin: 120px auto 0;
+    text-align: center ;
+    color: white;
+
+}
+/* text-shadow - usa-se para sombra na letra /// text-shadow: 5px(positivo vai para a direita e negativo vai para esquerda) 5px(vertical - vai para baixo e possitivo para cima) 5px(desfoque) coloque a cor também */
+.hero-content h1 {
+    
+    font-size: 56px;
+    text-shadow: 2px 2px 2px black;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+.hero-content p {
+    
+    background-color: rgba(0,0,0,0.7);
+    font-size: 18px;
+    display: inline-block;
+    padding: 20px;
+    border-bottom: 2px solid;
+
+}
+.hero nav ul {
+    margin: 20px 50px 0 0;
+    /* colocado text-align, pois coloquei ali na "li" o "display"*/
+    text-align: right;
+}
+.hero nav li {
+    display: inline-block;
+    list-style-type: none;
+    border: 1px solid white;
+    margin-left: 10px;
+    
+    
+}
+.hero nav a {
+    /*Sabemos que a tag "a" é linha, mas quero fazer com que ela possa ser utilizada como bloco, então coloco "display:block"*/
+    background-color: rgba(105, 104, 104, 0.3);
+    padding: 16px;
+    display:block;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 12px ;
+    letter-spacing: 2px;
+}
+/* lembrando que este a:hover faz com que eu coloque o mouse na área do link e me da a opção de ficar clicavel, não necessariamente precisa clicar no proprio link*/
+.hero nav a:hover {
+    background-color: rgba(22, 22, 22, 0.3);
+}
+
+/* Vamos para o conteúdo*/
+/* Posso usar tanto co "main" quanto a "section"*/
+main {
+    width: 90%;
+    margin: auto;
+    max-width: 860px;
+
+}
+/*o article de cima ficou grudado com o "hero", então eu crio uma section para fazer a separação com um padding-top*/
+section {
+    padding: 32px;
+}
+article {
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 32px;
+}
+article h2 {
+    border-bottom: 2px solid #ccc;
+    background-color: #eee;
+    padding: 10px;
+    margin-top:0;
+
+}
+/*Para trabalhar na tag "a", devo criar uma class*/
+.btn{
+    background-color: #cdc7c3;
+    display: block;
+    padding: 12px 16px;
+    border: 2px  #cdc7c3 ;
+    border-radius: 6px;
+    margin-left: auto;
+    width: fit-content;
+
+}
+/*Caso eu queira trabalhar somente a class btn , mas que seja da tag "a" somente, coloco "a.btn"(pode ser que tenha outrso btn)*/
+.rodape{
+    color: white;
+    background-color: #6b6c68;
+    text-align: center;
+    padding: 30px;
+    text-shadow: 2px 2px 2px black;
+
+}
+
+

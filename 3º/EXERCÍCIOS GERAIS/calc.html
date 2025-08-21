@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calc()</title>
+
+    <style>
+
+        html{
+            font-size: 62,5%;
+        }
+
+        header {
+            width: 100%;
+            background-color: rgba(175, 68, 68, 0.5);
+            height: 15rem;
+            font-size: 2rem;
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+        main {
+            /*min-height: 570px;   
+            background-color: #ccc;
+            font-size: 2rem;
+            margin-top: 15rem; /* 2- Quando eu coloca a altura minima em "px" o limite do meu scroll em cima fica o nome main embaixo do nome header */
+        }
+        main {
+            /*min-height: 100vh;
+            background-color: #ccc;
+            font-size: 2rem;
+            margin-top: 15rem; /* 1 - antes de colocar essa margin o meu main estava debaixo do meu header, pois se header agora tem position:fixed , ele irá se ficar na viewport/browser e scrollando ele fica la. quando eu coloco essa margin o main ao inés de ficar em baixa com o scroll em cima , ela só vai pra baixo se eu scrollar.*/
+        }
+        main {
+            /*min-height: calc(500px + 70px);
+            background-color: #ccc;
+            font-size: 2rem;
+            margin-top: 15rem; /* 3 - Fazendo o calculo ali em cima na altura minima , eu consigo ter o mesmo resultado de 100vh*/
+        }
+        main {
+            min-height: calc(100vh - 15rem - 2rem);
+            background-color: #ccc;
+            font-size: 2rem;
+            margin-top: 15rem; /* 3 - Fazendo o calculo ali em cima na altura minima , eu consigo ter o mesmo resultado de 100vh*/
+            /*Temos o mesmo resultado com a tela parada e com o scroll , porem se eu dimiui ou aumentar o zoom da tela tem uma diferença*/
+        }
+        footer{
+            height: 10rem;
+            font-size: 2rem;
+            background-color: blue;
+        }
+
+    </style>
+
+</head>
+<body>
+    <header>header</header>
+    <main>main</main>
+    <footer>footer</footer>
+</body>
+</html>

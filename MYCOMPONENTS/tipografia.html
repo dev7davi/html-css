@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>My Components</title>
+    <link rel="stylesheet" href="css/normalize">
+    <link rel="stylesheet" href="botoes.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="#"><img src="./Imagens Thambs/image.png" alt="Davi de Almeida Silva" class="perfil-img">
+            </a>
+
+            <ul>
+                <li><a href="mycomponets.html">Home</a></li>
+                <li><a href="tipografia.html">Tipografia</a></li>
+                <li><a href="cards.html">Cards</a></li>
+                <li><a href="listas.html">Listas</a></li>
+                <li><a href="formulario.html">Formulário</a></li>
+                <li><a href="botoes.html">Botões</a></li>
+                <li><a href="tabelas.html">Tabelas</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main class="main">
+        <h1>My Components</h1>
+
+        <article class="hightlight">
+            <h2>Tipografia</h2>
+            <p>A Tipografia transmite nossas definiçoes de tamanhos e espaçamento e deve ser utilizada respeitando a hierarquia dos elementos na interface</p>
+        </article>
+
+        <section>
+
+            <h3>Elements</h3>
+
+            <article>
+                <h4>Textos</h4>
+                <p>Esse texto está escrito em <b>negrito</b> e esse texto é um texto <strong>forte</strong></p>
+                <p>Esse texto está escrito em <i>itálico</i> e esse texto está <em>com ênfase</em></p>
+                <p>Esse texto é um texto <u class="underline">erado</u> e isso é um <a href="#">link</a>.(eu usei text-decoration para tirar o sublinhado do link, mas vem como padrão sublinhado) </p>
+            </article>
+
+            <article>
+                <h4>Sobreescrito e subscrito</h4>
+                <p>3<sup>2</sup> é igual à 9</p>
+                <p>A fórmula da Água é H<sub>2</sub>O.</p>
+            </article>
+            
+            <article>
+                <h4>Abreviações</h4>
+                <p> Para criar páginas na web precisamos aprender sobre <a href="#html"><abbr title="Hipertext Markup Language">HTML</abbr></a>.
+
+                </p>
+                <p>O <dfn id="html"><abbr title="Hipertext Markup Language">HTML</abbr></dfn> é a principal linguagem da web onde podemos incluir nosso conteúdo de forma semântica.</p>
+                <!-- O dfn"" seria "definição" - no caso, uma definição do HTML, só que ele vai trazer como definição aquilo que faz parte do contexto e é colocado no ancestral da definição mesmo. Por isso que a definição é o restante do parágrafo , porem o abrir e fechar da tag está no abbr. -->
+            </article>
+
+            <article>
+                
+                <h4>Citações</h4>
+
+                <blockquote>
+                    <p>O ruim não é ter trabalho. O ruim é ter de trabalhar</p>
+                <cite>Seu Madruga</cite>
+                </blockquote>
+
+            </article>
+
+            <article>
+                <!-- BLOCKQUOTE -->
+                <h4>Citações</h4>
+
+                <blockquote>
+                    <p>O ruim não é ter trabalho. O ruim é ter de trabalhar</p>
+                <cite>Seu Madruga</cite>
+                </blockquote>
+
+                <blockquote cite="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/blockquote">
+                    O Elemento HTML &lt;blockquote&gt; (ou Elemento HTML de citação de bloco) indica que o texto incluído é uma longa citação. 
+                    <cite>MDN</cite>
+                </blockquote>
+                <!-- Q -->
+                <p>Segundo o Seu Madruga <q>A vingança nunca é plena. Mata a alma e a envenena.</q></p>
+                <p>Outro exemplo abaixo.:</p>
+
+                <p>
+                    According to Mozilla's website,
+                    <q cite="https://www.mozilla.org/pt-BR/about/history/details/">Firefox 1.0 was released in 2004 and became a big sucess.</q>
+                </p>
+                <!-- CITE -->
+                <figure>
+                    <blockquote>
+                      <p>It was a bright cold day in April, and the clocks were striking thirteen.</p>
+                    </blockquote>
+                    <figcaption>
+                      First sentence in <cite><a href="http://www.george-orwell.org/1984/0.html">Nineteen Eighty-Four</a></cite> by George
+                      Orwell (Part 1, Chapter 1).
+                    </figcaption>
+                  </figure>
+                Mais informações podem ser encontradas em <cite>[ISO-0000]</cite>.
+
+            </article>
+<hr>
+            <article>
+                <h4>Coisas de computador</h4>
+
+                <p>A propriedade <code>background</code> do CSS serve para colocar uma imagem de fundo</p>
+
+                <pre>Este texto é um texto pré formatado.</pre>
+
+                <p>Outro exemplo:</p>
+
+                <pre>
+                    <code>
+                        body {
+                            display: flex;
+                            margin: 0;
+                            color: var(--terciary-color);
+                            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                            min-height: 100vh;
+                            line-height: 1.7;
+                            
+                        }
+                    </code>
+                </pre>
+                <pre>
+                    <code>
+body {
+    display: flex;
+    margin: 0;
+    color: var(--terciary-color);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'LGrande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    line-height: 1.7;
+                            
+}
+                    </code>
+                </pre>
+
+                <!-- Exemplo se tivéssemos trabalhando com Javascript -->
+                <p>
+                    Após executar o método <code>push()</code> Obtive o retorno<samp lang="en-us "> underfined has not a push() function</samp>
+                </p>
+
+                <p>Pressione a tecla <kbd>Ctrl</kbd> + <kbd>C</kbd> para copiar</p>
+
+            </article>
+
+            <article>
+                <h4>Data e horários</h4>
+
+                <p>O evento ocorrerá em <time datetime="2025-11-10">10 de Novembro de 2025</time>.</p>
+                <p>O evento ocorrerá em <time datetime="2025-11-10">10/11/2025</time>.</p>
+                <p>O evento ocorrerá em <time datetime="2025-11-10T20:00:00">20H00 - dia 10/11/2025</time>.</p>
+                <p>O evento ocorrerá em <time datetime="2025-11-10T20:00:00-03:00">20H00 - dia 10/11/2025</time>.</p>
+
+                <h4 lang="en-us">JS Conference</h4>
+
+                <p>O evento iniciará exatamente às <time datetime="19:00">19h00</time>.</p>
+
+                <!-- Digamos que o evento foi cancelado neste dia -->
+                <!-- eu quero indicar que foi cancelado mais a vista ao usuário -->
+                <p>O evento ocorrerá em 20H00 - dia <del datetime="2025-11-05">10/11/2025</del> <ins><time datetime="2025-11-11"> 11/11/2025</time></ins>.</p>
+
+            </article>
+
+
+        </section>
+    
+    
+    </main>
+</body>
+</html>

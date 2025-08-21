@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Formulário</title>
+</head>
+<body>
+
+    <form action="#" method="get">
+        <fieldset>
+            <legend>Introdução</legend>
+<!-----------------------------------email-------------------------------------------------->
+            <label for="email">Email</label>
+            <br>
+            <input type="email" name="email" id="email" placeholder="meuemail@gmail.com" autofocus>
+            <br>
+<!----------------------------------number-------------------------------------------------->            
+            <br>
+            <label for="filhos">Quantidade de filhos</label>
+            <br>
+            <input type="number" id="filhos" min="0" max="10"> 
+            <br>
+<!-----------------------------------date-------------------------------------------------->            
+            <br>
+            <label for="date">Data de Nascimento</label>
+            <br>
+            <input type="date" id="date" min="2024-03-01" max="2024-03-31"> 
+<!-----------------------------------radio-------------------------------------------------->          
+            <br>
+            <br>
+            Possui atividade extra?
+
+            <!--<label for="sim">Sim</label>
+            <input type="radio" name="atvExtra" id="sim">
+
+            <label for="nao">Não</label>
+            <input type="radio" name="atvExtra" id="nao">  ////// Ou posso fazer (foi o que recomendou) dessa forma que está embaixo-->
+
+            <label>
+                <input type="radio" name="atvExtra"> Sim
+            </label>
+            <label>
+                <input type="radio" name="atvExtra"> Não
+            </label>
+
+            
+        </fieldset>
+<!-------------------------------------checkbox------------------------------------------------>
+        <fieldset>
+            <legend>Área de interesse</legend>
+            <label>
+                <input type="checkbox" name="interesse" value="html" checked>HTML
+            </label>
+            <label>
+                <input type="checkbox" name="interesse" value="css">CSS
+            </label>
+            <label>
+                <input type="checkbox" name="interesse" value="js">JavaScript
+            </label>
+            <label> 
+                <input type="checkbox" name="interesse" value="python">Python
+            </label>
+            <label> 
+                <input type="checkbox" name="interesse" value="java">Java
+            </label>
+<!------------------------------------select + option------------------------------------------------->
+            <br>
+            <br>
+            <label>Escolha uma opção
+                <select name="linguagem" required > <!--required = Obrigatoriedade-->
+                    <!--<option value="Selecione">Selecione</option> ////// ou melhor--> 
+                    <option value=""> Selecione </option> <!--Coloco o value sem nada pois realmente esse "selecione" não vale nada-->
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">JavaScript</option>
+                    <option value="python">Python</option>
+                    <option value="java">Java</option>
+                 </select>
+            </label>
+            <br>
+            <br>
+<!------------------------------------optgroup------------------------------------------------->
+            <label>Escolha uma opção
+                <select name="linguagem" required multiple size="8">
+                    <option value=""> Selecione </option>
+
+                <optgroup label="Frontend">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">JavaScript</option>
+                </optgroup>
+                <optgroup label="Backend">
+                    <option value="python">Python</option>
+                    <option value="java">Java</option>
+                </optgroup>
+                 </select>
+            </label>
+            <br>
+            <br>
+<!------------------------------------optgroup------------------------------------------------->
+            <input type="text" list="linguagemList">
+            <datalist id="linguagemList">
+                <option value="HTML">
+                <option value="CSS">
+                <option value="JavaScript">
+                <option value="Python">
+                <option value="Java">
+                <option value="PHP">
+            </datalist>
+        </fieldset>
+
+        <br>
+        <br>
+        <fieldset>
+            <legend>Mensagem</legend>
+            <textarea name="msg" cols="30" rows="10"></textarea>
+            <br>
+            <br>
+            <textarea cols="50" rows="10" disabled ou readonly>
+            
+
+                CONTRATO DE UTILIZAÇÃO
+
+   1.1 REGRA 1
+   1.2 REGRA 2
+            </textarea>
+            <label>
+            <input type="checkbox">Li e aceito os termos
+            </label>
+            <br>
+            <br>
+            <input type="file">
+            <br>
+            <br>
+            <input type="hidden" value="abc123">
+            <br>
+            <br>
+            <input type="button" value="Botão"> <!--sem função para formulário - apenas para a linguagem-->
+            <button type="submit">Botão</button>
+            <input type="search" >
+            <br>
+            <br>
+            <input type="range" min="0" max="10" step="2">
+            <br>
+            <br>
+            <input type="time"> 
+            <input type="color" name="" id="">
+            
+        </fieldset>
+            <input type="submit" value ="Mandar">
+    </form>
+    
+</body>
+</html>
+<!--Caderno-->

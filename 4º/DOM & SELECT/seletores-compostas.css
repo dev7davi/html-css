@@ -1,0 +1,93 @@
+article {
+    border: 2px solid blue;
+    padding: 2em;
+}
+
+/* O espaço representa descendencia*/
+article a { 
+    color: rgb(255, 2, 171);
+}
+
+/*Desejo selecionar todas as tags <b> que é ..filha direta.. da tag <a>*/
+article a > b { 
+    background-color: brown;
+}
+
+/* Desejo selecionar o ..irmão adjacente.. do <p> */
+article p + h4 {
+    border: 2px solid purple;
+    text-align: center;
+}
+
+/*Desejo selecionar os ..proximos irmãos.. <h4> */
+article h4 ~ h3 {
+    background-color: aqua;
+}
+
+article h4 ~ p {
+    background-color: rgb(58, 126, 126);
+}
+
+/* Desejo selecionar o ..irmão adjacente.. da mesma familia*/
+article p + p {
+    border: 3px dashed #ccc;
+}
+
+/*Desejo selecionar a ..descendencia do <a>*/
+article p a {
+    border-top: 1px solid blue;
+}
+/*--------- atributos ----------*/
+/*Desejo selecionar [atributo] da tag <a. --  sendo o href (lenbrando que é o nome, e não (="")*/
+
+a[href] {
+    letter-spacing: 5px;
+}
+
+a[href="#"] {
+    font-weight: bold;
+}
+
+img[src$=".jpg"] {
+    width: 300px;
+    height: 169.5px;
+}
+
+img[src$=".png"] {
+    border-radius: 30px;
+}
+
+article img + img {
+    border-radius: 60px;
+}
+
+img[src^="../"] {
+    border: 2px groove black;
+}
+a[href^="https"] {
+    border: 5px groove black;
+}
+
+/*not*/
+
+.paragrafo_shadow {
+    text-shadow: 2px 2px 2px rgb(5, 4, 5);
+}
+p:not(.paragrafo_shadow) {
+    background-color: rgba(2,2,2, .3);
+}
+
+article p:not(.paragrafo_shadow) {
+    letter-spacing: -2px;
+}
+article a b:not(.paragrafo_shadow) {
+    letter-spacing: -2px;
+}
+
+
+fieldset label:not([for]) {
+    background-color: blue;
+    border-radius: 50%;
+
+}
+

@@ -1,0 +1,228 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Belleza&family=Italiana&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Belleza&family=Federo&family=Italiana&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Viaoda+Libre&display=swap');
+
+@font-face {
+    font-family: "Italiana", sans-serif;
+    src: url(Font/OFL.txt), url(Font/Italiana-Regular.ttf);
+
+    font-family: "Belleza", sans-serif;
+    src: url(Font/OFLBelleza.txt), url(Font/Belleza-Regular.ttf);
+
+    font-family: "Federo", sans-serif;
+    src: url(Font/OFLFedero.txt), url(Font/Federo-Regular.ttf);
+
+    font-family: "Viaoda Libre", serif;
+    src: url(Font/OFLViaoda.txt), url(Font/ViaodaLibre-Regular.ttf);
+}
+
+:root {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 62,5%;
+
+}
+body {
+    background-color: #fafbfc;
+    margin: 0 auto;
+}
+.hero {
+    margin: 1em 2em 0 2em;
+    margin-bottom: 5em;
+
+}
+.hero-section {  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.hero-cabecario {
+    background-color: #162028;
+    display: flex;
+    align-items: center;
+    min-width: 95vw;
+    justify-content: space-between;
+    height: 50px;
+    
+}
+.nome-site {
+    color: #fafbfc;
+    font-family: "Viaoda Libre", serif;
+    padding-left: 200px;
+    font-size: 20px;
+    
+    
+}
+/*.divmenu{
+    
+}*/
+.divul {
+    display: flex;
+    gap: 50px;
+    list-style: none; 
+    padding-right: 50px;  
+    
+}
+.divul li{
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    font-size: .8em;
+    
+    
+}
+.divul a {
+    text-decoration: none;
+    color: #768794;
+    
+}
+.divul li a:hover {
+    color: #fafbfc;
+    border-bottom: 3px solid #22303b;
+    padding-bottom: 14px;
+    padding-top: 14px;
+    transition-property: color, border;
+    transition-duration: .5s, 0s;
+    
+}
+.hero-img {
+    margin: 0;
+}
+.hero-img img {
+    width: 95vw;
+    
+}
+
+/* ---------------------MAIN-------------------*/
+
+.main {
+    margin: 1em 2em 0 2em;
+    margin-bottom: 5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: 95vw;
+}
+.section1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5em;
+}
+.section1 h2 {
+    display: flex;
+    justify-content: center;
+    font-family: "Viaoda Libre", serif;
+    letter-spacing: 1px;
+    color: #555;
+    font-size: 2em;
+    
+}
+.section1 p {
+    display: flex;
+    justify-content: center;
+    width: 900px;
+    min-width: 32px;
+    line-height: 2em;
+    color: #555;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: .8rem;
+}
+/* ---------------- Section 2 -----------------*/
+
+.section2{
+    display: flex;
+    justify-content: center;
+    gap: 3em;
+    min-width: 95vw;
+}
+.div-model {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.div-modelos_ph3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1px;
+    
+}
+.div-modelos_ph3 p{
+    margin-top: -5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: .8rem;
+    color: #555;
+}
+.div-modelos_ph3 h3{
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    color: #555;
+}
+.div-model img {
+    width: 300px;
+    
+}
+
+
+/* ------------SECTION 3------------*/
+
+.section3 {
+    margin: 1em 2em 0 2em;
+    margin-bottom: 5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0;
+    background-image: url(Fotos/bg_detalhe.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.div-textos_ph2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 70em;
+    margin: 100px 0 100px 0;
+    
+
+}   
+.div-textos_ph2 h2{
+    font-family: "Viaoda Libre", serif;
+    color: #ffffff;
+    font-size: 3em;
+    text-transform: uppercase;
+    margin-right: 200px;
+    letter-spacing: 1.5px;
+    
+}
+.div-textos_ph2 p {
+    padding-right: 140px;
+    margin-right: 380px;
+    color: #ffffff;
+}
+
+
+
+
+/* --------------- footer --------------- */
+
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: #0b171f;
+    padding: 16px;
+    letter-spacing: 2px;
+    color: #6f8597;
+    margin: 0em 2em 5em 2em;
+    
+}

@@ -1,0 +1,64 @@
+p :first-child {
+    color: blueviolet;
+}
+div :not(p) {
+    color: rgb(81, 146, 137);
+}
+:first-child {
+    text-transform: uppercase;
+}
+
+div:last-child {
+    color: orange;
+}
+
+b a:last-child {
+    text-transform:none ;
+}
+
+p:nth-child(3) {
+    background-color: brown;
+}
+
+p:first-of-type{
+    background-color: aqua;
+}
+
+p:last-of-type {
+    background-color: rgb(164, 230, 208); 
+}
+
+a:nth-of-type(2) {
+    background-color: rgb(243, 0, 243);
+}
+
+/*         posso escolher quais eu quero no item de lista atraves de uma "conta"     */
+
+/* posso fazer isso que irá selecionar as linhas */
+
+/*li:nth-child(8),
+li:nth-child(5),
+li:nth-child(2) {
+    background-color: brown;
+}*/
+
+/* Porém é insano */     /* Então se eu quero os números *primos (não de familia kkk) eu utilizo a palavra dentro dos parenteses (odd)*/
+
+li:nth-child(odd) {
+    background-color: blueviolet;
+}
+
+/*ol:nth-child( 2n) {
+    background-color: brown;
+}*/
+
+ol:nth-child(3n - 2){
+    background-color: blue;
+}
+
+p:nth-of-type(3n - 2) {
+    text-align: right;
+    border: 1px solid black;
+}
+/* Ele vai escolher em qualquer lugar essa sequencia especifica de 1, 4, 7, 10*/
+

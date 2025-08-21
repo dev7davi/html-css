@@ -1,0 +1,190 @@
+
+        /* input[type=checkbox]+label span {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background-color: rgb(180, 133, 224);
+            
+
+        } 
+        /* Ele vai selecionar o irmão mais novo que o mais velho (label) , porém tem o span que é o descendente do label */
+
+        /* ------------------------------------------------------------------- */
+
+        /* label span{
+            margin: 0 5px 0 10px;
+            display: inline-block;
+            width: 15px;
+            height: 15px;
+            background-color: blueviolet;
+        } 
+        input[type="checkbox"] {
+            display: none;
+        }
+        input[type=checkbox]:checked+label span {
+            height: 5px;
+            width: 10px;
+            border-left: 2px solid black;
+            border-bottom: 2px solid black;
+            transform: rotate(-45deg);
+            transform-origin: 0 100%;
+            background: none;
+        } */
+            
+        /* -------------------------------------------------------------------- */
+
+        /* label span {
+            display: inline-block;
+            width: 25px;
+            height: 25px;
+            background-color: red;
+        }
+
+        input[type="checkbox"]:checked + label span {
+            background-color: blue;
+            
+        }
+
+        input[type="checkbox"]:checked + label span::before {
+            content: "";
+            display: block;
+            width: 10px;
+            height: 5px;
+            margin: 10px 6px;
+            border: 5px solid rgb(255, 255, 255);
+            border-top: transparent;
+            border-right: transparent;
+            transform: translate(5px) rotate(-45deg);
+            transform-origin: 0 100%;
+            
+        }
+        input[type="checkbox"] {
+            display: none;
+        } */
+
+        /* -------------------------------------------------------------------- */
+
+        /* label span {
+            display: inline-block;
+            font-size: 20px;
+            width: 25px;
+            height: 25px;
+            background-color: red;
+        }
+
+        .chk1:checked + label span {
+            background-color: blue;
+            position: relative;
+        }
+
+        .chk1:checked + label span::before {
+            content: "";
+            display: block;
+            border: 2px solid rgb(255, 255, 255);
+            position: absolute;
+            top:2px ;
+            right:8px ;
+            bottom:8px ;
+            left:10px ;
+            transform: rotate(45deg);
+            border-left-color: transparent;
+            border-top-color: transparent;
+            
+            
+        }
+        .chk1 {
+            display: none;
+        }  */
+
+        /* --------------------------------------------- */
+
+        
+
+        /* .lbl2 span{
+            
+            display: inline-block;
+            font-size: 20px;
+            width: 25px;
+            height: 25px;
+            background-color: red;
+        }
+
+        .lbl2 input[type="checkbox"]:checked + span{
+            background-color: blue;
+            position: relative;
+        }
+        .lbl2 input[type="checkbox"]:checked + span::before {
+            content: "";
+            display: block;
+            border: 2px solid rgb(255, 255, 255);
+            position: absolute;
+            top:2px ;
+            right:8px ;
+            bottom:8px ;
+            left:10px ;
+            transform: rotate(45deg);
+            border-left-color: transparent;
+            border-top-color: transparent;
+        }
+        input[type="checkbox"] {
+            display: none;
+        } */
+       .switch {
+        --switch-color: #cfd8dc;
+        --time: .5s;
+        
+       }
+       .switch .ret {
+        display: inline-block;
+        width: 2em;
+        height: 1em;
+        border-radius: 1em;
+        outline: 1px solid var(--switch-color);
+        overflow: hidden;
+        position: relative;
+       }
+       
+       .switch .ret::after {
+        content: '';
+        display: block;
+        width: 1em;
+        height: 1em;
+        border-radius: 50%;
+        background-color: var(--switch-color);
+        transition: transform .5s ease-in-out ;
+        position: absolute;
+        z-index: 1;
+       }
+       .switch input:checked + span::after{
+        transform: translatex(100%);
+       }
+       .switch .ret::before {
+           content: '';
+           display: inline-block;
+           width: 100%;
+           height: 100%;
+           background-color: rgb(49, 182, 16);
+           transform: translate(-100%);
+           transition: transform var(--time) ease-in-out;
+           position: absolute;
+           z-index: 0;
+        }
+        .switch input:checked + span::before {
+            transform: translatex(0);
+        }
+        .switch input[type="checkbox"] {
+           width: 1px;
+           height: 1px;
+           padding: 0;
+           margin: 0;
+           overflow: hidden;
+           position: absolute;
+          outline: none;
+         }
+
+        .switch input:focus + .ret{
+            outline: 2px solid black;
+            outline-offset: 2px; /*Utilizo o offset quando quero separar um pouco mais o outline */
+        }
+
+        

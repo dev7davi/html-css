@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+
+    <style>
+
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(0, 0, 0);
+            color: white;
+        }
+        form {
+            margin: 0;
+            
+        }
+        fieldset {
+            background-image: linear-gradient(rgb(219, 14, 14), rgba(173, 11, 11, 0.966), rgba(173, 11, 11, 0.637), rgba(173, 11, 11, 0.26));
+            width: 200px;
+            height: 180px;
+            box-shadow: 0px 0px 10px rgb(199, 19, 19);
+            border: none;
+            border-radius: 10px;
+            
+           
+            
+        }
+        fieldset:hover {
+            box-shadow: 0px 0px 20px rgb(199, 19, 19);
+            transition-property: box-shadow;
+            transition-duration: .5s;  
+        }
+        
+        
+        .legend {
+            color: rgb(255, 255, 255);
+            text-align: center;
+            font-size: 15px;
+            padding: 5px 2px;
+            margin-top: 5px;
+            border-radius: 6.5px;
+            border-bottom: 1px solid rgb(255, 255, 255); 
+        }
+
+        .label_input {
+            display: flex;
+            flex-direction: column;
+            margin-top: 15px;
+
+            
+            
+
+        }
+        .user_label {
+            margin-bottom: 5px;
+            font-size: 12px;
+        } 
+        .user_input {
+            text-align: center;
+            margin-bottom: 5px;
+            width: 100%;
+            
+        }
+        .submit {
+            
+            display: flex;
+            justify-content: center;
+            margin-top: 13px;
+            
+        }
+        
+
+
+
+
+    </style>
+
+</head>
+<body>
+
+    <h1>Login</h1>
+
+    <form action="#" method="post">
+        <fieldset>
+            <div class="legend">
+                <legend>Entre com seus dados de acesso</legend>
+            </div>
+                <div class="label_input">
+
+                    <div class="user_label">
+                        <label for="user">Usuário</label>
+                    </div>
+
+                    <div class="user_input">
+                        <input type="text" id="user" required   autofocus>
+                    </div>
+
+                    <div class="user_label">
+                        <label for="pass">Senha</label>
+                    </div>
+                    <div class="user_input">
+                        <input type="password" id="pass">
+                    </div>
+                    
+                </div>
+
+                </div>
+            <div class="submit">
+                <input type="submit" value="Entrar">
+            </div>
+
+        </fieldset>
+    </form>
+    
+</body>
+</html>

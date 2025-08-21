@@ -1,0 +1,113 @@
+<!doctype html>
+<!-- doctype informa ao agente de usuario a versão do html que deve ser renderizada-->
+<html lang="pt-br">
+
+<head>
+    <title> Backgrounds, cores, gradientes e efeitos </title>
+    <meta charset="utf-8">
+    <meta name="author" content="Serliv">
+    <meta name="description" content="descrição bacanuda">
+    <meta name="keywords" content="html5, tecnologia">
+
+   
+
+
+
+</head>
+
+
+<style>
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: brown;
+    margin-bottom: 50vh;
+
+}
+h1 {
+    font-size: 48px;
+    font-weight: lighter;
+    text-align: center;
+}
+.card {
+    width: 300px;
+    background-color: white;
+    padding: 40px 30px 30px 50px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.card::before {
+    content: "";
+    display: block;
+    width: 34px;
+    height: 34px;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+
+.card_title{
+    margin: 0;
+    font-weight: lighter;
+}
+
+.exemplo{
+    width: 0;
+    height: 0;
+    /* background-color: yellow; */
+    border-top: 50px solid brown;
+    border-right: 50px solid black;
+    margin-top: 30px;
+}
+.clippath>div {
+    width: 300px;
+    height: 300px;
+    margin: 30%;
+    background-image: repeating-linear-gradient(45deg, yellow 10%, orange 20%);
+}
+.card{
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+#d1{
+    clip-path: polygon(25% 0%, 75% 0%, 47% 51%, 75% 100%, 25% 100%, 0% 50%);
+}
+#d2 {
+    clip-path: circle(50% at center);
+}
+#d3 {
+    clip-path: ellipse(50% 15% at center);
+}
+#d4 {
+    clip-path: inset(15px 20px 30px 40px);
+}
+#d5 {
+    clip-path: inset(30px round 20px 80px 40px);
+}
+#d6 {
+    clip-path: circle(40% at top);
+    
+}
+/* https://bennettfeely.com/clippy/ */
+</style>
+
+<body>
+    <article class="card">
+        <h2 class="card_title">Lorem ipsum dolor</h2>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus nihil adipisci quisquam modi quibusdam suscipit voluptas repellendus veritatis. Perferendis, doloremque.
+        </p>
+    </article>
+
+    <div class="exemplo"></div>
+
+    <section class="clippath">
+        <div id="d1"></div>
+        <div id="d2"></div>
+        <div id="d3"></div>
+        <div id="d4"></div>
+        <div id="d5"></div>
+        <div id="d6"></div>
+    </section>
+
+</body>

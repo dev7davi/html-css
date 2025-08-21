@@ -1,0 +1,74 @@
+html {
+    font-size: 62,5%;
+    background-color: #ccc;
+    
+}
+
+body {
+    min-width: 20em;
+
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+
+}
+.div_content {
+    margin: .5em;
+}
+.div_content img{
+    width: 10rem;
+    height: 8rem;
+    box-shadow: 1px 1px 1px 1px black;
+       
+}
+
+.a_content p {
+    margin-bottom: .5em;
+}
+
+.btn {
+    color: white;
+    background-color: rgb(88, 88, 230);
+    border-radius: .2rem;
+    box-shadow: 1px 1px 1px 1px black;
+    cursor: pointer;
+}
+
+@media screen and (min-width:400px) and (orientation:portrait) {
+    
+body {
+    min-width: 2em;
+
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+
+}
+.div_content {
+    margin: .5em;
+}
+.div_content img{
+    width: 10rem;
+    height: 8rem;
+    box-shadow: 1px 1px 1px 1px black;
+       
+}
+
+.a_content p {
+    margin-bottom: .5em;
+}
+
+.btn {
+    color: white;
+    background-color: rgb(88, 88, 230);
+    border-radius: .2rem;
+    box-shadow: 1px 1px 1px 1px black;
+    cursor: pointer;
+}
+}

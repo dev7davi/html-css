@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio / Video</title>
+</head>
+<body>
+    <!-- <audio controls autoplay loop>
+        <source src="./S. 18 - incorporation/Conteúdo 18/mozart_trompa.mp3" type:"audio/mp3">
+        <source src="./S. 18 - incorporation/Conteúdo 18/mozart_trompa.ogg" type:"audio/ogg">
+        <p>Infelizmente seu navegador não suporta o recurso de áudio</p>    
+    </audio> -->
+
+    <video controls autoplay loop muted>
+        <source src="./S. 18 - incorporation/Conteúdo 18/video.mp4" type:"video/mp4">
+        <source src="./S. 18 - incorporation/Conteúdo 18/video.ogv" type:"video/ogg"> 
+        <!-- Quando eu coloco o video com a terminação ogv - ele
+        tem que ser colocado como ogg, semelhante ao audio -->
+        <source src="./S. 18 - incorporation/Conteúdo 18/video.webm" type:"video/webm">
+        <track default src="./S. 18 - incorporation/Conteúdo 18/track.en.vtt" kind="captions" srclang="en" label:'English'>
+        <track default src="./S. 18 - incorporation/Conteúdo 18/track.pt.vtt" kind="captions" srclang="pt" label:'Português'>
+        <!-- A sequencia da track importa. Quando eu coloco o ingles primeiro, ele terá prioridade no default. -->
+        <p>Infelizmente seu navegador não suporta o recurso de áudio</p>  
+
+
+<!-- O atributo kind pode conter os seguintes valores: subtitles, captions, descriptions, chapters e metadata.
+
+Abaixo, transcrevi o conteúdo traduzido do site da MDN mostrando as diferenças e casos de uso.
+
+- Atributo "kind"
+
+    Como a faixa de texto deve ser usada. Se omitido, o tipo padrão é subtitles. Se o atributo contiver um valor inválido, ele será usado metadata(as versões do Chrome anteriores a 52 tratavam um valor inválido como subtitles). As seguintes palavras-chave são permitidas:
+
+------- kind:"subtitles"
+
+    As legendas fornecem a tradução do conteúdo que não pode ser compreendido pelo espectador. Por exemplo, fala ou texto que não seja inglês em um filme em inglês.
+    As legendas podem conter conteúdo adicional, geralmente informações extras de fundo. Por exemplo, o texto no início dos filmes Star Wars ou a data, hora e local de uma cena.
+
+------- kind:"captions"
+
+    As legendas ocultas fornecem uma transcrição e possivelmente uma tradução do áudio.
+    Pode incluir informações não verbais importantes, como pistas musicais ou efeitos sonoros. Pode indicar a fonte da sugestão (por exemplo, música, texto, personagem).
+    Adequado para usuários surdos ou quando o som está mudo.
+
+------- kind:"descriptions"
+
+    Descrição textual do conteúdo do vídeo.
+    Adequado para usuários cegos ou onde o vídeo não pode ser visto.
+
+------- kind:"chapters"
+
+Os títulos dos capítulos devem ser usados ​​quando o usuário estiver navegando no recurso de mídia.
+metadata
+
+Faixas usadas por scripts. Não visível para o usuário.
+Fonte: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/track -->
+
+    </video>
+
+    <style>
+       ::cue{
+        
+       }
+    </style>
+
+</body>
+</html>

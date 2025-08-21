@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Scroll Suave com JavaScript</title>
+    <style>
+        /* Estilo básico */
+        section {
+            height: 500px;
+            padding: 20px;
+            background-color: #f4f4f4;
+            margin: 50px 0;
+            border: 1px solid #ddd;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#section1">Seção 1</a>
+        <a href="#section2">Seção 2</a>
+        <a href="#section3">Seção 3</a>
+        <a href="#section4">Seção 4</a>
+    </nav>
+
+    <section id="section1">
+        <h2>Seção 1</h2>
+        <p>Conteúdo da Seção 1</p>
+    </section>
+
+    <section id="section2">
+        <h2>Seção 2</h2>
+        <p>Conteúdo da Seção 2</p>
+    </section>
+
+    <section id="section3">
+        <h2>Seção 3</h2>
+        <p>Conteúdo da Seção 3</p>
+    </section>
+
+    <section id="section4">
+        <h2>Seção 4</h2>
+        <p>Conteúdo da Seção 4</p>
+    </section>
+
+    <script>
+        // Função para rolar até a seção desejada
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault(); // Previne o comportamento padrão do link
+
+                // Rola suavemente até o elemento alvo
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

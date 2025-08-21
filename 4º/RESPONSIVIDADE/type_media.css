@@ -1,0 +1,19 @@
+.only_print {
+    color: rgb(255, 0, 0);
+    font-family: serif;
+}
+/* a::after {
+    content: " (link href)";
+    display: inline-block;
+    margin-left: .5em;
+
+} */
+a::after {
+    content: "(" attr(href) ")";
+    display: inline-block;
+    margin-left: .5em;
+
+}
+
+
+

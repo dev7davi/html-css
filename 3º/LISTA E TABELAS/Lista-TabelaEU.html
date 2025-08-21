@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Listas Aninhadas e Tabelas</title>
+    <style>
+        
+
+td, th{
+    background-color: rgb(136, 214, 140);
+    padding: 12px 200px;
+    border: 1px solid black;
+    
+}
+th {
+    background-color: brown;
+    font-weight: bold;
+}
+caption {
+    padding: 20px;
+}
+table {
+    
+    margin: 120px;
+    font-family: Arial;
+    border-collapse: collapse;
+}
+    </style>
+</head>
+<body>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2
+            <ul>
+                <li>Item 2.1</li>
+                <li>Item 2.2</li>
+            </ul>
+        </li>
+        <li>Item 3</li>
+    </ul>
+    
+    <dl>
+        <dt>HTML</dt>
+        <dd>Linguagem de marcação de hiper texto</dd>
+        <dd>Desenvolver sites na web</dd>
+
+        <dt>CSS</dt>
+        <dd>Linguagem para criação de folhas de estilo em cascata</dd>
+
+        <dt>internet</dt>
+        <dt>www</dt>
+        <dd>Rede mundial de computadores</dd>
+
+    </dl>  
+    
+    <h1>TR - Linhas / TD - Colunas</h1>
+    <h2>Trabalhando com rowspan e colspan</h2>
+        <table>
+            <tr>
+                <td>1A</td><td>1B</td>
+            </tr>
+            <tr>
+                <td>2A</td><td>2B</td>
+            </tr>
+            <tr>
+                <td>3A</td><td>3B</td>
+            </tr>
+        </table>
+        <br>
+        <table>
+            <tr>
+                <td colspan="2">1A</td>
+            </tr>
+            <tr>
+                <td rowspan="2">2A</td><td>2B</td><td>2C</td>
+            </tr>
+            <tr>
+                <td rowspan="2">3B</td><td>3C</td>
+            </tr>
+        </table>
+        <br>
+        <table>
+            <tr>
+                <td colspan="2">1A</td>
+            </tr>
+            <tr>
+                <td>2A</td><td>2B</td>
+            </tr>
+            <tr>
+                <td>3A</td><td>3B</td>
+            </tr>
+        </table>
+    <h2>Table Header</h2>
+    <h3>Table head, Table body e Table footer</h3>
+
+    <h4>Trabalhando com header  (sem a semântica {thead e tbody})</h4>
+    <table>
+        <tr>
+            <th>1A</th><th>1B</th>
+        </tr> 
+        <tr>
+            <td>2A</td><td>2B</td>
+        </tr>
+        <tr>
+            <td>3A</td><td>3B</td>
+        </tr>
+    </table>
+    <h4>Trabalhando com Table head e Table body (com a semântica {thead e tbody})</h4>
+    <table>
+        <thead>
+            <tr>
+                <th>1A</th><th>1B</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2A</td><td>2B</td>
+            </tr>
+            <tr>
+                <td>3A</td><td>3B</td>
+            </tr>
+        </tbody>
+    </table>
+    <h4>Trabalhando com Table footer (com a semântica {tbody e tfoot})</h4>
+    <table>
+        <tbody>
+            <tr>
+                <td>2A</td><td>2B</td>
+            </tr>
+            <tr>
+                <td>3A</td><td>3B</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th>FA</th><th>FB</th> <!--Posso utilizar também o <td> sem problemas-->
+            </tr>
+        </tfoot>
+    </table>
+
+
+
+<!------------------------------ TABELA ----------------------------->
+
+
+
+<h1>EXERCÍCIO FINAL</h1>
+
+<table class="table_collapse">
+    <caption>Tabela de preços de cursos</caption>
+    <thead class="head">
+        <tr>
+            <th>Área</th>
+            <th>Cursos</th>
+            <th>Investimento</th>
+        </tr>
+    </thead>
+    <tbody class="body"><!--Pode começar fazendo o máximo de colunas que apresenta para depois utilizar o rowspan ou colspan-->
+        <tr>
+            <td rowspan="4">Design</td>
+        </tr>
+        <tr>
+            <td>InDesign</td><td>R$ 1.000,00</td>
+        </tr>
+            <td>Photoshop</td><td>R$ 1.000,00</td>
+        <tr>
+            <td>Ilustrator</td><td>R$ 1.000,00</td>
+        </tr>
+        <tr>
+            <td rowspan="5">Development</td>
+        </tr>
+        <tr>
+            <td>HTML</td><td>R$ 1.000,00</td>
+        </tr>
+            <td>CSS</td><td>R$ 1.000,00</td>
+        <tr>
+            <td>Javascript</td><td>R$ 1.000,00</td>
+        </tr>
+        <tr>
+            <td>PHP</td><td>R$ 1.000,00</td>
+        </tr>
+        
+    </tbody>
+    <tfoot class="foot">
+        <tr>
+            <td colspan="4" class="footer_nobold">Valores sujeitos a alterações sem prévio aviso</td>
+        </tr>
+    </tfoot>
+</table>
+
+<!-----------------Tabela feita pelo curso----------------->
+<table class="table_collapse">
+    <caption>Tabela de preços de cursos</caption>
+    <thead class="head">
+        <tr>
+            <th>Área</th>
+            <th>Cursos</th>
+            <th>Investimento</th>
+        </tr>
+    </thead>
+<!--Primeiro faça linha por linha e depois se uma "célula" precisar ser apenas uma palavra, você usa o rowspan ou colspan-->
+    <tbody>
+        <tr>
+            <td rowspan="3">Design</td>
+            <td>InDesign</td>
+            <td>R$ 1.000,00</td>
+        </tr>
+        <tr>
+            <!-- <td>Design</td> -->
+            <td>Photoshop</td>
+            <td>R$ 1.000,00</td>
+        </tr>
+        <tr>
+            <!-- <td>Design</td> -->
+            <td>Ilustrator</td>
+            <td>R$ 1.000,00</td>
+        </tr>
+        <tr>
+            <td rowspan="4">Development</td>
+            <td>HTML</td>
+            <td>R$ 1.000,00</td>
+        </tr>
+        <tr>
+            <!-- <td>Development</td> -->
+            <td>CSS</td>
+            <td>R$ 1.000,00</td>
+        </tr>
+        <tr>
+            <!-- <td>Development</td> -->
+            <td>Javascript</td>
+            <td>R$ 1.000,00</td>
+        </tr>
+        <tr>
+            <!-- <td>Development</td> -->
+            <td>PHP</td>
+            <td>R$ 1.000,00</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <th colspan="3">Valores sujeitos a alterações sem prévio aviso</th>
+        </tr>
+    </tfoot>
+
+
+</body>
+</html>
