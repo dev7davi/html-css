@@ -1,0 +1,25 @@
+# Assets pesados — usar via CDN no HTML
+**/FONTAWE/
+**/fontawesome*/
+**/icomoon-WEBFONT/
+**/icomoon-SVG/
+
+# ZIPs desnecessários dentro dos projetos
+**/*.zip
+
+# Arquivos de mídia pesados
+**/*.mp4
+**/*.mov
+**/*.ogg
+**/*.ogv
+**/*.webm
+**/*.mp3
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.code-workspace

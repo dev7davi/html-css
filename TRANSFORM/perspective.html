@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D perspective</title>
+
+    <style>
+        body{
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .cena {
+            border: 2px solid #ccc;
+            width: 300px;
+            aspect-ratio: 1;
+            margin: 80px;
+        }
+
+        .plano {
+            background-color: red;
+        }
+
+        #cena1 {
+            perspective: 200px;
+        }
+
+        #cena1 .plano {
+            width: 200px;
+            aspect-ratio: 1;
+            margin: 50px;
+            
+            transform: rotateY(45deg);
+            /* animation: vai_vem 1s infinite alternate ease-in-out; */
+        }
+
+        /* @keyframes vai_vem {
+            from {
+                transform: rotateY(-45deg);
+            }
+            to {
+                transform: rotateY(45deg);
+            }
+        } */
+
+    </style>
+
+</head>
+<body>
+    
+    <div class="cena" id="cena1">
+        <div class="plano">Plano</div>
+    </div>
+
+</body>
+</html>

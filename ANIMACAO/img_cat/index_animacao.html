@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+
+    <style>
+
+        
+        #cat {
+            width: 400px;
+            height: 200px;
+            background-image: url(./img_cat/walking_sprite.png);
+            background-position:top left;
+            animation: anda2 .7s steps(12) infinite;
+            background-repeat: no-repeat;
+        }
+       
+
+        @keyframes anda2 {
+            from {
+                background-position: 0 0px;
+            }
+            
+            to {
+                background-position: 0 -2390px;
+            }
+        }
+        #cat2 {
+            width: 400px;
+            height: 200px;
+            background-image: url(./img_cat/walking_sprite.png);
+            background-position:top right;
+            animation: anda3 1.4s steps(6) infinite;
+            
+
+            transform: scaleX(-1);
+        }
+       
+
+        @keyframes anda3 {
+            from {
+                background-position: 0 0px;
+            }
+            
+            to {
+                background-position: 0 -1200px;
+            }
+        }
+
+        
+
+    </style>
+
+</head>
+<body>
+
+    <div id="cat"></div>
+    <div id="cat2"></div>
+    
+
+</body>
+</html>

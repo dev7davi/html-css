@@ -1,0 +1,118 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: radial-gradient(#3f5efb, #aa46fb);
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100;
+}
+
+h1 {
+    font-weight: 100;
+    text-align: center;
+}
+
+main {
+    background-color: white;
+    width: 620px;
+    padding: 2rem;
+    box-sizing: border-box;
+    box-shadow: 0px 15px 20px -10px rgb(0 0 0 / .5);
+}
+
+.game {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 90px);
+    gap: 1rem;
+
+    perspective: 500px;
+}
+
+.card {
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0px 15px 20px -10px rgb(0 0 0 / .5);
+
+    transform-style: preserve-3d;
+    transition: .3s transform;
+}
+
+
+
+
+.card img {                         
+    max-width: 100%;
+    position: absolute;
+    overflow: hidden;
+    object-fit: cover; /* faz com que nunca venha deformar a imagem (como se fosse o background-image:cover) */
+    height: 100%;
+    width: 100%;
+    box-shadow: 0px 0px 10px -6px rgb(0 0 0 / .5);
+
+    border-radius: 10px;
+    backface-visibility: hidden;
+}
+
+.card_front {
+    transform: rotateY(180deg);
+}
+
+
+main:has(#check1:checked) .game .card1 ,
+main:has(#check2:checked) .game .card2 ,
+main:has(#check3:checked) .game .card3 ,
+main:has(#check4:checked) .game .card4 ,
+main:has(#check5:checked) .game .card5 ,
+main:has(#check6:checked) .game .card6 ,
+main:has(#check7:checked) .game .card7 ,
+main:has(#check8:checked) .game .card8 ,
+main:has(#check9:checked) .game .card9 ,
+main:has(#check10:checked) .game .card10 ,
+main:has(#check11:checked) .game .card11 ,
+main:has(#check12:checked) .game .card12 ,
+main:has(#check13:checked) .game .card13 ,
+main:has(#check14:checked) .game .card14 ,
+main:has(#check15:checked) .game .card15 ,
+main:has(#check16:checked) .game .card16 {
+    transform: rotateY(180deg);
+    
+}
+main:has(#check1:focus-visible) .game .card1 ,
+main:has(#check2:focus-visible) .game .card2 ,
+main:has(#check3:focus-visible) .game .card3 ,
+main:has(#check4:focus-visible) .game .card4 ,
+main:has(#check5:focus-visible) .game .card5 ,
+main:has(#check6:focus-visible) .game .card6 ,
+main:has(#check7:focus-visible) .game .card7 ,
+main:has(#check8:focus-visible) .game .card8 ,
+main:has(#check9:focus-visible) .game .card9 ,
+main:has(#check10:focus-visible) .game .card10 ,
+main:has(#check11:focus-visible) .game .card11 ,
+main:has(#check12:focus-visible) .game .card12 ,
+main:has(#check13:focus-visible) .game .card13 ,
+main:has(#check14:focus-visible) .game .card14 ,
+main:has(#check15:focus-visible) .game .card15 ,
+main:has(#check16:focus-visible) .game .card16 {
+    outline: 2px solid black;
+    outline-offset: 2px;
+    
+}
+
+/* Posso tambem colocar ao inves de só focus, eu colocar focus-visible - ele vai fazer com que eu click com o mouse e não apareça o outline. Que no caso quando é só o focus ele mantem o outline */
+/* 
+input {
+    position: absolute;
+    opacity: 0;
+}  utilizei isso para esconder os inputs que funcionou também , porém segue abaixo como o prof. fez.*/
+
+.controls {
+    position: absolute;
+    clip: rect(1px, 1px, 1px, 1px) ;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+

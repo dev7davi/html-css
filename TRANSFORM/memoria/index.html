@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memoria</title>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap" rel="stylesheet">
+
+    <style>
+        /* input[type="checkbox"]:checked+label span {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background-color: red;
+        } */
+
+        body {
+            background-color: #202020;
+            color: white;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+
+        
+        section {
+            border-radius: 10px;
+            background-color: black;
+            backdrop-filter: blur(10px);
+            width: 40em;
+            height: 40em;
+            margin: 27px;
+
+            
+            
+        }
+
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        
+
+        article {
+           display: flex;
+           justify-content: center;
+           align-items: center;
+
+           width: 100%;
+           flex-wrap: wrap;
+           gap: .5em;
+
+        }
+
+        /* ------------------ */
+
+        .cena {
+            width: 8em;
+            aspect-ratio:  1;
+
+            perspective: 600px;
+            
+            
+        }
+
+        .card1 {
+            position: relative;
+            transition: 1s transform;
+            transform-style: preserve-3d
+        }
+        .card2 {
+            position: relative;
+            transition: 1s transform;
+            transform-style: preserve-3d
+        }
+        input{ 
+            display: none;
+        }
+
+        
+        input[type="checkbox"]:checked+label .card2{
+            transform: rotateY(180deg);  
+        }
+        
+
+        .card_face {
+            position: absolute;
+            width: 100%;
+            aspect-ratio: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+
+            backface-visibility: hidden;
+            
+        }
+
+        .card1_front {
+            
+            background-position: center;
+            background-image: url(./img/back.png);
+            background-repeat: no-repeat;
+            background-size: contain;   
+        }
+        .card1_back {
+            transform: rotateY(180deg);
+            background-image: url(./img/08.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        /* --- */
+        .card2_front {
+            
+            background-position: center;
+            background-image: url(./img/back.png);
+            background-repeat: no-repeat;
+            background-size: contain;   
+        }
+        .card2_back {
+            transform: rotateY(180deg);
+            background-image: url(./img/07.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        /* --- */
+        .card3_front {
+            
+            background-position: center;
+            background-image: url(./img/back.png);
+            background-repeat: no-repeat;
+            background-size: contain;   
+        }
+        .card3_back {
+            transform: rotateY(180deg);
+            background-image: url(./img/06.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        /* --- */
+        .card4_front {
+            
+            background-position: center;
+            background-image: url(./img/back.png);
+            background-repeat: no-repeat;
+            background-size: contain;   
+        }
+        .card4_back {
+            transform: rotateY(180deg);
+            background-image: url(./img/05.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        /* --- */
+        .card5_front {
+            
+            background-position: center;
+            background-image: url(./img/back.png);
+            background-repeat: no-repeat;
+            background-size: contain;   
+        }
+        .card5_back {
+            transform: rotateY(180deg);
+            background-image: url(./img/04.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        /* --- */
+        .card6_front {
+            
+            background-position: center;
+            background-image: url(./img/back.png);
+            background-repeat: no-repeat;
+            background-size: contain;   
+        }
+        .card6_back {
+            transform: rotateY(180deg);
+            background-image: url(./img/03.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        /* --- */
+        .card7_front {
+            
+            background-position: center;
+            background-image: url(./img/back.png);
+            background-repeat: no-repeat;
+            background-size: contain;   
+        }
+        .card7_back {
+            transform: rotateY(180deg);
+            background-image: url(./img/02.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        /* --- */
+        .card8_front {
+            
+            background-position: center;
+            background-image: url(./img/back.png);
+            background-repeat: no-repeat;
+            background-size: contain;   
+        }
+        .card8_back {
+            transform: rotateY(180deg);
+            background-image: url(./img/01.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        
+
+        
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- <h1>Checkbox</h1>
+
+    <input type="checkbox" name="html" id="html">
+    <label for="html">
+        <span>HTML</span>
+    </label> -->
+
+
+    <section>
+        <main>
+
+            <h1>Memory Game</h1>
+
+            <article>
+                <input type="checkbox" class="ck" id="ck1">
+                <label for="ck1">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card1_front card_face"></div>
+                            <div class="card1_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck2">
+                <label for="ck2">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card3_front card_face"></div>
+                            <div class="card3_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck3">
+                <label for="ck3">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card5_front card_face"></div>
+                            <div class="card5_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck4">
+                <label for="ck4">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card7_front card_face"></div>
+                            <div class="card7_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck5">
+                <label for="ck5">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card2_front card_face"></div>
+                            <div class="card2_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck6">
+                <label for="ck6">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card4_front card_face"></div>
+                            <div class="card4_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck7">
+                <label for="ck7">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card4_front card_face"></div>
+                            <div class="card4_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck8">
+                <label for="ck8">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card6_front card_face"></div>
+                            <div class="card6_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck9">
+                <label for="ck9">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card8_front card_face"></div>
+                            <div class="card8_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck10">
+                <label for="ck10">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card7_front card_face"></div>
+                            <div class="card7_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck11">
+                <label for="ck11">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card1_front card_face"></div>
+                            <div class="card1_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck12">
+                <label for="ck12">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card3_front card_face"></div>
+                            <div class="card3_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck13">
+                <label for="ck13">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card5_front card_face"></div>
+                            <div class="card5_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck14">
+                <label for="ck14">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card6_front card_face"></div>
+                            <div class="card6_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck15">
+                <label for="ck15">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card2_front card_face"></div>
+                            <div class="card2_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                <input type="checkbox" class="ck" id="ck16">
+                <label for="ck16">
+                    <div class="cena">
+                        <div class="card2">
+                            <div class="card8_front card_face"></div>
+                            <div class="card8_back card_face"></div>
+                        </div>
+                    </div>
+                </label>
+                
+            </article>
+
+        </main>
+    </section>
+
+</body>
+
+</html>

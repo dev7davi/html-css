@@ -1,0 +1,323 @@
+    
+    
+    body {
+        background:radial-gradient(ellipse at top left, #ffffff -20%, #ffe100 100%);
+
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        grid-template-rows: repeat(12, 1fr);
+        overflow-y:hidden ;
+    } 
+
+    #wrapper {
+        width: 100%;
+        height: max-content;
+        display: grid;
+        grid-column: 2 / span 10;
+        grid-row: 1 / span 6;
+        padding-top: 4em;
+        
+
+    }
+
+    #wrapper header {
+       
+        grid-row: span 3;
+    }
+
+    main {
+        grid-row: 5 / auto;
+        position: relative;
+        
+    }
+    main section {
+        
+        grid-row: 3 / auto;
+        max-width: 31.6em;
+
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: column;
+        padding: 3em 0 ;
+        
+    }
+
+
+    section>p {
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: #111111;
+        font-size: 1.2em;
+        line-height: 1.5em;
+    }
+
+    span {
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+
+    section h1,
+    strong {
+        font-family: 'Arial Black', sans-serif;
+        color: #111111;
+        font-size: 3em;
+        line-height: 1.1em;
+        margin: 0;
+        
+    }
+    section h1{
+        padding: 1em 0 1em 0;
+    }
+
+    strong {
+        font-size: 1.2em;
+        text-transform: uppercase;
+        color: rgb(150, 3, 3);
+    }
+
+
+    span {
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+
+    .section form {
+        margin-top: 2em;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+
+    input {
+        
+        width: 10em;
+        padding: .9em;
+        font-size: 1em;
+        border: 1.8px solid #11111155;
+        border-radius: 0.3em;
+        
+        background-color: transparent;
+        
+    }
+    section form input:nth-child(2) {
+        color: white;
+        font-weight: bold;
+        letter-spacing: .1em;
+        width: 10em;
+        padding: 1em;
+        font-size: 1em;
+        border: none;
+        border-radius: 0.3em;
+        box-shadow: 0 0 0.5em #00000055;
+        background-color: #8c0202;
+        cursor: pointer;
+        
+
+        animation: button 1s infinite alternate;
+        transition: outline .5s ease-in-out;
+        
+    }
+    section form input:nth-child(2):hover {
+        animation-play-state: paused;
+        outline: 1px solid #8c0202;
+        background-color: transparent;
+    }
+
+    @keyframes button {
+        from {
+            background-color: #8c0202;
+        }
+
+        to {
+            background-color: #ff0000c1;
+        }
+    }
+    
+
+    
+
+    /* ------ icons ------ */
+    .animation_main{
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 7em; 
+        z-index: -1;
+        
+    }
+
+    .animation {
+        position: relative;
+        width: 66em;
+        height: auto;
+        
+    }
+
+      @keyframes icon_move1 {
+        from {
+            transform:scale(1);
+            
+        }
+
+        to {
+            transform:scale(1.02);
+        }
+    }
+      @keyframes icon_up1 {
+        from {
+            top: 5em;
+            
+        }
+
+        to {
+            top: 6em;
+        }
+    }
+      @keyframes icon_up2 {
+        from {
+             top: 1em;
+            
+        }
+
+        to {
+            top: 2em;
+        }
+    }
+      @keyframes icon_up3 {
+        from {
+            top: 0em;
+            
+        }
+
+        to {
+            top: -1em;
+        }
+    }
+      @keyframes icon_up4 {
+        from {
+            top: 20em;
+            
+        }
+
+        to {
+            top: 21em;
+        }
+    }
+      @keyframes icon_up5 {
+        from {
+            top: -4em;
+            
+        }
+
+        to {
+            top: -3em;
+        }
+    }
+      @keyframes icon_up6 {
+        from {
+            top: 18em;
+            
+        }
+
+        to {
+            top: 17em;
+        }
+    }
+      
+/* 
+      @keyframes icon_move2 {
+        from {
+            transform: scale(1) rotate(0deg);
+        }
+
+        50% {
+            transform: scale(1.2) rotate(-20deg);
+        }
+
+        to {
+            transform: scale(1.1) rotate(20deg);
+        }
+    }
+     */
+
+    .animation img:nth-child(1) {
+        position: absolute;
+        right: 21em;
+        top: 5em;
+        
+        z-index: 3;
+        width: 15%;
+
+        animation: icon_move1 2s infinite  ease-in-out alternate,
+                   icon_up1 2s infinite  ease-in-out alternate;
+        
+    }
+
+
+    .animation img:nth-child(2) {
+        position: absolute;
+        right: 0em;
+        top: 2em;
+        
+        z-index: 3;
+        width: 15%;
+
+        animation: icon_move1 1.5s infinite  ease-in-out alternate,
+                   icon_up2 1.5s infinite  ease-in-out alternate;
+    }
+
+
+    .animation img:nth-child(3) {
+        position: absolute;
+        top: 0em;
+        left: 36em;
+        width: 50%;
+        z-index: 4;
+
+        animation: icon_move1 2.1s infinite  ease-in-out alternate,
+                   icon_up3 2.1s infinite  ease-in-out alternate;
+        
+    }
+    .animation img:nth-child(4) {
+        position: absolute;
+        right: 15em;
+        top: 20em;
+        z-index: 5;
+        width: 20%;
+
+        animation: icon_move1 1.7s infinite  ease-in-out alternate,
+                   icon_up4 1.7s infinite  ease-in-out alternate;
+
+    }
+    .animation img:nth-child(5) {
+        position: absolute;
+        right: 10em;
+        top: -4em;
+        z-index: 5;
+        width: 20%;
+
+        animation: icon_move1 1.9s infinite ease-in-out alternate,
+                  icon_up5 1.9 infinite ease-in-out alternate;
+    }
+    .animation img:nth-child(6) {
+        position: absolute;
+        left: 58em;
+        top: 18em;
+        z-index: 5;
+        width: 15%;
+
+        animation: icon_move1 2s infinite  ease-in-out alternate,
+                   icon_up6 2s infinite  ease-in-out alternate;
+
+    }
+
+
+
+
+
+    
+
+
